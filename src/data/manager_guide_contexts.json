@@ -1,0 +1,480 @@
+{
+  "contexts": [
+    {
+      "route": "/manager/about",
+      "screenshot": "/guide/pages/about.png",
+      "label": {
+        "en": "About",
+        "cn": "关于"
+      },
+      "intro": {
+        "en": "The artist profile behind /about: biography, CV sections, portrait, and an optional portfolio PDF.",
+        "cn": "/about 的艺术家资料：简介、简历分区、肖像，以及可选的作品集 PDF。"
+      },
+      "tips": [
+        {
+          "en": "Biography is line-per-paragraph: each line becomes a paragraph on the public page.",
+          "cn": "简介一行一段：每行在公开页就是一段。"
+        },
+        {
+          "en": "Portrait accepts a WEBP upload (800KB or less) or a pasted image URL.",
+          "cn": "肖像支持上传 WEBP（不超过 800KB）或粘贴图片地址。"
+        },
+        {
+          "en": "The portfolio button appears on /about only when a PDF is attached.",
+          "cn": "只有在附了 PDF 时，/about 才会出现作品集按钮。"
+        }
+      ],
+      "sections": [
+        "about-page",
+        "editing",
+        "form-settings",
+        "images"
+      ]
+    },
+    {
+      "route": "/manager/artwork",
+      "screenshot": "/guide/pages/artwork.png",
+      "label": {
+        "en": "Artwork",
+        "cn": "作品"
+      },
+      "intro": {
+        "en": "The works catalogue: cover, title, artist, type, medium, year, and display order. Its gallery = every Image whose tag equals that work's title (not stored in the work).",
+        "cn": "作品目录：封面、标题、艺术家、类型、材质、年份，以及显示顺序。 它的相册 = 图库里所有「标签 == 该作品标题」的图片（不存进作品里）。"
+      },
+      "tips": [
+        {
+          "en": "Click a card title to edit; delete sits at the card footer and asks first.",
+          "cn": "点卡片标题编辑；删除在卡片底部，且会先确认。"
+        },
+        {
+          "en": "Excel edit is a full spreadsheet with auto-save — best for many changes.",
+          "cn": "Excel 编辑是整张电子表格、自动保存——适合大量修改。"
+        },
+        {
+          "en": "The Order page controls the Artist / Exhibition / Art Fair sequences.",
+          "cn": "排序页控制 艺术家 / 展览 / 艺博会 的顺序。"
+        },
+        {
+          "en": "Cover vs gallery: the cover is the one image you pick here; the gallery is every Image whose tag equals this artwork's title (see the Images section).",
+          "cn": "封面 vs 相册：封面是你在这选的一张图；相册是图库里所有「标签 == 本作品标题」的图（见「图片」章节）。"
+        }
+      ],
+      "sections": [
+        "editing",
+        "images",
+        "ordering",
+        "batch-meta",
+        "form-settings"
+      ]
+    },
+    {
+      "route": "/manager/exhibition",
+      "screenshot": "/guide/pages/exhibition.png",
+      "label": {
+        "en": "Exhibition",
+        "cn": "展览"
+      },
+      "intro": {
+        "en": "Shows: dates, cover, and the works that belong to each exhibition. Its gallery = every Image whose tag equals the exhibition title.",
+        "cn": "展览：日期、封面，以及每场展览包含的作品。 它的相册 = 图库里所有「标签 == 该展览标题」的图片。"
+      },
+      "tips": [
+        {
+          "en": "Add works via Related works — they appear in the show's Works block.",
+          "cn": "通过「关联作品」添加，它们会出现在该展览的作品区。"
+        },
+        {
+          "en": "That Works block is ordered in Artwork → Order page (Exhibition tab).",
+          "cn": "作品区顺序在 作品 → 排序页（展览标签）设置。"
+        },
+        {
+          "en": "The public list sorts by date; reorder numbers are optional.",
+          "cn": "公开列表按日期排序，排序编号是可选的。"
+        },
+        {
+          "en": "Cover vs gallery: the cover is the one image you pick here; the gallery is every Image whose tag equals this exhibition's title.",
+          "cn": "封面 vs 相册：封面是你在这选的一张图；相册是图库里所有「标签 == 本展览标题」的图。"
+        }
+      ],
+      "sections": [
+        "editing",
+        "images",
+        "ordering",
+        "relations-marks"
+      ]
+    },
+    {
+      "route": "/manager/event",
+      "screenshot": "/guide/pages/event.png",
+      "label": {
+        "en": "Event",
+        "cn": "活动"
+      },
+      "intro": {
+        "en": "News and events surfaced on /news. Its gallery = every Image whose tag equals the event title.",
+        "cn": "/news 上展示的新闻与活动。 它的相册 = 图库里所有「标签 == 该活动标题」的图片。"
+      },
+      "tips": [
+        {
+          "en": "Same form and list patterns as artwork.",
+          "cn": "表单和列表模式与作品一致。"
+        },
+        {
+          "en": "Cover vs gallery: the cover is the one image you pick here; the gallery is every Image whose tag equals this event's title.",
+          "cn": "封面 vs 相册：封面是你在这选的一张图；相册是图库里所有「标签 == 本活动标题」的图。"
+        }
+      ],
+      "sections": [
+        "editing",
+        "images",
+        "ordering"
+      ]
+    },
+    {
+      "route": "/manager/image",
+      "screenshot": "/guide/pages/image.png",
+      "label": {
+        "en": "Image",
+        "cn": "图库"
+      },
+      "intro": {
+        "en": "The media library every other collection draws from: one row per image file.",
+        "cn": "所有集合共用的媒体库：每个图片文件一行。"
+      },
+      "tips": [
+        {
+          "en": "WEBP only, 800KB per file; anything else is refused with a clear alert.",
+          "cn": "只收 WEBP，单张不超过 800KB；其它会明确提示并拒绝。"
+        },
+        {
+          "en": "The banner counts records with no cover — Show missing covers filters to them.",
+          "cn": "横幅统计没封面的记录——「显示缺失封面」只看这些。"
+        },
+        {
+          "en": "Batch upload attaches many images to one record at once.",
+          "cn": "批量上传一次把多张图挂到一条记录上。"
+        }
+      ],
+      "sections": [
+        "images",
+        "ordering"
+      ]
+    },
+    {
+      "route": "/manager/meta",
+      "screenshot": "/guide/pages/meta.png",
+      "label": {
+        "en": "Site Meta",
+        "cn": "站点信息"
+      },
+      "intro": {
+        "en": "Site-wide settings: identity, footer, menus, SEO, and the Under construction switch.",
+        "cn": "全站设置：站点标识、页脚、菜单、SEO，以及「网站施工中」开关。"
+      },
+      "tips": [
+        {
+          "en": "Changes take effect on the next page load — no redeploy needed.",
+          "cn": "刷新即生效，无需重新部署。"
+        },
+        {
+          "en": "Menus are edited per interface language; switch EN / 中文 top-right.",
+          "cn": "菜单按界面语言分开编辑；右上切 EN / 中文。"
+        },
+        {
+          "en": "Under construction hides the public site but keeps the manager reachable.",
+          "cn": "「施工中」隐藏公开站点，但后台仍可进入。"
+        }
+      ],
+      "sections": [
+        "site-status",
+        "batch-meta"
+      ]
+    },
+    {
+      "route": "/manager/form-settings",
+      "screenshot": "/guide/pages/form-settings.png",
+      "label": {
+        "en": "Form settings",
+        "cn": "表单设置"
+      },
+      "intro": {
+        "en": "Per form: which sections and fields appear, which are required, and which are core.",
+        "cn": "逐表单：哪些区块与字段显示、哪些必填、哪些为核心。"
+      },
+      "tips": [
+        {
+          "en": "Turning Show off hides a field but keeps its stored value.",
+          "cn": "关掉「显示」只隐藏字段，不删除已存的值。"
+        },
+        {
+          "en": "Required is enforced when the form is submitted.",
+          "cn": "「必填」在提交表单时校验。"
+        },
+        {
+          "en": "Essential first tucks advanced fields under More details.",
+          "cn": "「先显示核心字段」把高级字段收进「更多信息」。"
+        }
+      ],
+      "sections": [
+        "form-settings"
+      ]
+    },
+    {
+      "route": "/manager/typography",
+      "screenshot": "/guide/pages/typography.png",
+      "label": {
+        "en": "Typography",
+        "cn": "字体设置"
+      },
+      "intro": {
+        "en": "Type for the public site and the manager: family per language, size per part, plus custom fonts.",
+        "cn": "前台与后台的字体：每语言字体、每部分字号，以及自定义字体。"
+      },
+      "tips": [
+        {
+          "en": "The Site / Manager switch sets each surface's type independently.",
+          "cn": "Site / Manager 开关分别设置前台与后台的字体。"
+        },
+        {
+          "en": "Each row shows where the part appears and previews it live.",
+          "cn": "每一行都标明出现位置，并实时预览。"
+        },
+        {
+          "en": "Add a custom font by URL, then pick it from the family list.",
+          "cn": "按 URL 添加自定义字体，再从字体列表里选。"
+        }
+      ],
+      "sections": [
+        "typography"
+      ]
+    },
+    {
+      "match": "/batch_edit$",
+      "screenshot": "/guide/pages/batch_edit.png",
+      "label": {
+        "en": "Batch edit",
+        "cn": "批量编辑"
+      },
+      "intro": {
+        "en": "Edit many records in one table: filter first, change cells, then commit the whole set.",
+        "cn": "在一张表里批量改记录：先筛选、改单元格，再整体提交。"
+      },
+      "tips": [
+        {
+          "en": "Filter the list before entering, so only the rows you want appear.",
+          "cn": "进入前先筛选，只出现你要的行。"
+        },
+        {
+          "en": "Double-click a cell; Enter commits it, but nothing is saved until Save all changes.",
+          "cn": "双击单元格；回车提交该格，但点「保存全部改动」前不写入。"
+        },
+        {
+          "en": "There is no undo — export a CSV first.",
+          "cn": "没有撤销——先导出 CSV。"
+        }
+      ],
+      "sections": [
+        "batch-meta"
+      ]
+    },
+    {
+      "match": "/order$",
+      "screenshot": "/guide/pages/order.png",
+      "label": {
+        "en": "Order",
+        "cn": "排序"
+      },
+      "intro": {
+        "en": "Set the display order for a page: pick a dimension, drag, then Save order.",
+        "cn": "设置某页面的显示顺序：选维度、拖动、再保存排序。"
+      },
+      "tips": [
+        {
+          "en": "Artist / Exhibition / Art Fair are independent sequences.",
+          "cn": "艺术家 / 展览 / 艺博会 是相互独立的顺序。"
+        },
+        {
+          "en": "The eye hides a work on the current tab only.",
+          "cn": "眼睛只把作品从当前标签隐藏。"
+        },
+        {
+          "en": "Dragging alone saves nothing — press Save order.",
+          "cn": "只拖不保存等于没改——记得点保存排序。"
+        }
+      ],
+      "sections": [
+        "ordering"
+      ]
+    },
+    {
+      "match": "/reorder$",
+      "screenshot": "/guide/pages/reorder.png",
+      "label": {
+        "en": "Reorder",
+        "cn": "拖动排序"
+      },
+      "intro": {
+        "en": "Drag cards to change order; nothing is stored until you save.",
+        "cn": "拖动卡片改顺序；保存前不会写入。"
+      },
+      "tips": [
+        {
+          "en": "Grab a card anywhere to drag it.",
+          "cn": "在卡片任意处抓取即可拖动。"
+        },
+        {
+          "en": "Unnumbered items sort after numbered ones.",
+          "cn": "没编号的排在已编号之后。"
+        },
+        {
+          "en": "Save to commit the new order.",
+          "cn": "保存才真正应用新顺序。"
+        }
+      ],
+      "sections": [
+        "ordering"
+      ]
+    },
+    {
+      "match": "/excel$",
+      "screenshot": "/guide/pages/excel.png",
+      "label": {
+        "en": "Excel edit",
+        "cn": "Excel 编辑"
+      },
+      "intro": {
+        "en": "A spreadsheet over the whole collection, with auto-save — best for many edits at once.",
+        "cn": "覆盖整张集合的电子表格，自动保存——适合一次性大量修改。"
+      },
+      "tips": [
+        {
+          "en": "Double-click a cell to edit; sort by year / title / type / series from the header.",
+          "cn": "双击单元格编辑；在顶部按年份 / 标题 / 类型 / 系列排序。"
+        },
+        {
+          "en": "Pick an auto-save interval (2 / 5 / 10 min) or press Save to commit now.",
+          "cn": "选自动保存间隔（2/5/10 分钟）或点保存立即提交。"
+        },
+        {
+          "en": "Desktop only — the entry hides on narrow screens.",
+          "cn": "仅桌面端——窄屏会隐藏入口。"
+        }
+      ],
+      "sections": [
+        "batch-meta"
+      ]
+    },
+    {
+      "match": "/batch_upload$",
+      "screenshot": "/guide/pages/batch_upload.png",
+      "label": {
+        "en": "Batch upload",
+        "cn": "批量上传"
+      },
+      "intro": {
+        "en": "Attach many images to one artwork / exhibition / event in a single pass.",
+        "cn": "一次把多张图挂到同一个作品 / 展览 / 活动。"
+      },
+      "tips": [
+        {
+          "en": "Pick the target first, then drag the files in.",
+          "cn": "先选目标，再拖入文件。"
+        },
+        {
+          "en": "WEBP only, 800KB per file.",
+          "cn": "只收 WEBP，单张不超过 800KB。"
+        },
+        {
+          "en": "Each file becomes its own Image row, tagged with the target.",
+          "cn": "每个文件生成一条图片记录，并打上目标标签。"
+        }
+      ],
+      "sections": [
+        "images"
+      ]
+    },
+    {
+      "match": "/r2-files$",
+      "screenshot": "/guide/pages/r2-files.png",
+      "label": {
+        "en": "R2 files",
+        "cn": "R2 文件"
+      },
+      "intro": {
+        "en": "Read-only list of the media bucket — every object, its size, and last-modified time.",
+        "cn": "媒体存储桶的只读列表——每个对象的大小与最后修改时间。"
+      },
+      "tips": [
+        {
+          "en": "Download CSV exports the list; Copy URLs copies every public URL.",
+          "cn": "下载 CSV 导出列表；复制 URL 复制全部公开地址。"
+        },
+        {
+          "en": "Load more pages through the bucket when there are many objects.",
+          "cn": "对象很多时用「加载更多」翻页。"
+        }
+      ],
+      "sections": [
+        "images"
+      ]
+    },
+    {
+      "match": "/hover$",
+      "screenshot": "/guide/pages/hover.png",
+      "label": {
+        "en": "Hover image",
+        "cn": "悬停图"
+      },
+      "intro": {
+        "en": "Choose the image shown when a visitor hovers an artist name.",
+        "cn": "选择访客悬停艺术家名字时显示的图片。"
+      },
+      "tips": [
+        {
+          "en": "One image per name.",
+          "cn": "每个名字一张图。"
+        },
+        {
+          "en": "Saved on the image record, so it follows the file.",
+          "cn": "保存在图片记录上，跟随文件。"
+        }
+      ],
+      "sections": [
+        "images"
+      ]
+    },
+    {
+      "match": "(/create$|/edit$)",
+      "screenshot": "/guide/pages/create.png",
+      "label": {
+        "en": "Form",
+        "cn": "表单"
+      },
+      "intro": {
+        "en": "Create or edit one record: numbered sections, fields grouped into tabs, submit at the bottom.",
+        "cn": "新建或编辑一条记录：编号分区、字段按标签分组、底部提交。"
+      },
+      "tips": [
+        {
+          "en": "Language and Form settings sit above the tabs.",
+          "cn": "语言与表单设置在标签上方。"
+        },
+        {
+          "en": "Submit to save; required fields turn red when empty.",
+          "cn": "提交才保存；必填项为空会标红。"
+        },
+        {
+          "en": "Form settings hides fields you never fill.",
+          "cn": "表单设置可隐藏你不填的字段。"
+        }
+      ],
+      "sections": [
+        "editing",
+        "images",
+        "form-settings"
+      ]
+    }
+  ]
+}

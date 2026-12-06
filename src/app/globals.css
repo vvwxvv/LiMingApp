@@ -1,0 +1,1417 @@
+@import "../styles/theme.css";
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* -- Theme palette: ONE definition per mode ------------------------------- */
+/* Legacy names (--text-primary ...) stay because components still use them,
+   but they now alias the token layer: tokens.css is the only place a colour
+   is decided, and this file only maps the old names onto it. */
+:root,
+.light {
+  --background-primary:          var(--color-bg);
+  --background-secondary:        #ffffff;
+  --background-tertiary:         #ffffff;
+  --text-primary:                var(--color-fg);
+  --text-secondary:              #000000;
+  --text-accent:                 #374151;
+  --border-light:                var(--color-fg);
+  --border-medium:               var(--color-fg);
+  --border-dark:                 var(--color-fg);
+  --border-dashed:               #d1d5db;
+  --interactive-border:          #d1d5db;
+  --interactive-border-hover:    var(--color-fg);
+  --interactive-background-hover:#f9fafb;
+  --background-overlay:          rgba(255, 255, 255, 0.3);
+  --shadow-medium:               0 6px 20px rgba(0, 0, 0, 0.08);
+  --font-family:                 inherit;
+}
+
+[data-theme="dark"],
+.dark {
+  --background-primary:          var(--color-bg);
+  --background-secondary:        #1a1a1a;
+  --background-tertiary:         #2a2a2a;
+  --text-primary:                var(--color-fg);
+  --text-secondary:              #9ca3af;
+  --text-accent:                 #d1d5db;
+  --border-light:                #374151;
+  --border-medium:               #4b5563;
+  --border-dark:                 var(--color-fg);
+  --border-dashed:               #4b5563;
+  --interactive-border:          #4b5563;
+  --interactive-border-hover:    #9ca3af;
+  --interactive-background-hover:#1a1a1a;
+  --background-overlay:          rgba(0, 0, 0, 0.3);
+  --shadow-medium:               0 6px 20px rgba(0, 0, 0, 0.3);
+  --font-family:                 inherit;
+}
+
+ 
+/* ── Tailwind base reset overrides ─────────────────────────────────────────── */
+ 
+
+ 
+/* Ensure day mode has proper black text in all containers */
+[data-theme="light"] .text-black,
+[data-theme="light"] .text-black *,
+.light .text-black,
+.light .text-black * {
+  color: #000000 !important;
+}
+
+/* Night mode - ensure white text in boxes/containers */
+[data-theme="dark"] .text-white,
+.dark .text-white {
+  color: #ffffff !important;
+}
+
+[data-theme="dark"] .text-white *,
+.dark .text-white * {
+  color: #ffffff !important;
+}
+
+/* Dark theme Material-UI overrides */
+[data-theme="dark"] .MuiFormControl-root .MuiOutlinedInput-root,
+[data-theme="dark"] .MuiSelect-select,
+[data-theme="dark"] .MuiFormControl-root,
+[data-theme="dark"] .MuiFormControl-root .MuiInputBase-root,
+[data-theme="dark"] .MuiPopover-root .MuiPaper-root,
+[data-theme="dark"] .MuiFormControl-root .MuiOutlinedInput-root.Mui-focused,
+[data-theme="dark"] .MuiFormControl-root .MuiOutlinedInput-root.Mui-focused .MuiInputBase-input,
+[data-theme="dark"] .MuiInputBase-root,
+[data-theme="dark"] .MuiInputBase-root.Mui-focused,
+[data-theme="dark"] .MuiInputBase-root.Mui-focused .MuiInputBase-input,
+[data-theme="dark"] .MuiSelect-root,
+[data-theme="dark"] .MuiSelect-root.Mui-focused,
+[data-theme="dark"] .MuiSelect-root.Mui-focused .MuiSelect-select {
+  background-color: var(--background-primary) !important;
+}
+
+/* Dark theme thin white borders - make white borders thinner in night mode */
+[data-theme="dark"] .border-white,
+.dark .border-white {
+  border-width: 1px !important;
+}
+
+[data-theme="dark"] .border-2,
+.dark .border-2 {
+  border-width: 1px !important;
+}
+
+/* Dark theme reduced white padding - make padding smaller in night mode */
+[data-theme="dark"] .p-6,
+.dark .p-6 {
+  padding: 0.75rem !important; /* Reduce from 1.5rem to 0.75rem */
+}
+
+[data-theme="dark"] .p-8,
+.dark .p-8 {
+  padding: 1rem !important; /* Reduce from 2rem to 1rem */
+}
+
+[data-theme="dark"] .p-5,
+.dark .p-5 {
+  padding: 0.625rem !important; /* Reduce from 1.25rem to 0.625rem */
+}
+
+/* Dark theme reduced gaps */
+[data-theme="dark"] .gap-6,
+.dark .gap-6 {
+  gap: 1rem !important; /* Reduce from 1.5rem to 1rem */
+}
+
+/* Dark theme reduced margins */
+[data-theme="dark"] .mb-6,
+.dark .mb-6 {
+  margin-bottom: 1rem !important; /* Reduce from 1.5rem to 1rem */
+}
+
+[data-theme="dark"] .mt-6,
+.dark .mt-6 {
+  margin-top: 1rem !important; /* Reduce from 1.5rem to 1rem */
+}
+
+/* Specific overrides for common thick white border patterns in night mode */
+[data-theme="dark"] .border-2.border-black.dark\:border-white,
+.dark .border-2.border-black.dark\:border-white {
+  border-width: 1px !important;
+}
+
+[data-theme="dark"] .border-2.border-black,
+.dark .border-2.border-black {
+  border-width: 1px !important;
+}
+
+/* Override any border-2 classes in dark mode to be thinner */
+[data-theme="dark"] [class*="border-2"],
+.dark [class*="border-2"] {
+  border-width: 1px !important;
+}
+
+/* Make white borders more subtle in dark mode */
+[data-theme="dark"] .border-white,
+.dark .border-white {
+  border-color: rgba(255, 255, 255, 0.7) !important; /* Make white borders slightly transparent */
+}
+
+/* Reduce white padding in dark mode for better visual balance */
+[data-theme="dark"] .px-6,
+.dark .px-6 {
+  padding-left: 0.75rem !important;
+  padding-right: 0.75rem !important;
+}
+
+[data-theme="dark"] .py-6,
+.dark .py-6 {
+  padding-top: 0.75rem !important;
+  padding-bottom: 0.75rem !important;
+}
+
+[data-theme="dark"] .px-8,
+.dark .px-8 {
+  padding-left: 1rem !important;
+  padding-right: 1rem !important;
+}
+
+[data-theme="dark"] .py-8,
+.dark .py-8 {
+  padding-top: 1rem !important;
+  padding-bottom: 1rem !important;
+}
+
+/* Form label styles - align left with border */
+.form-label {
+  display: block;
+  margin-bottom: 8px;
+  text-align: left;
+  position: relative;
+  padding-left: 12px;
+}
+
+.form-label::before {
+  content: '';
+  position: absolute;
+  left: 0;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 3px;
+  height: 16px;
+  background-color: var(--border-medium);
+  border-radius: 2px;
+}
+
+/* Dark theme form label border */
+[data-theme="dark"] .form-label::before,
+.dark .form-label::before {
+  background-color: var(--border-light);
+}
+
+/* Ensure all form labels use these styles */
+label[for],
+.form-section label,
+.ant-form-item-label > label,
+.MuiFormControl-root label,
+.MuiInputLabel-root {
+  display: block !important;
+  margin-bottom: 8px !important;
+  text-align: left !important;
+  position: relative !important;
+  padding-left: 12px !important;
+}
+
+label[for]::before,
+.form-section label::before,
+.ant-form-item-label > label::before,
+.MuiFormControl-root label::before,
+.MuiInputLabel-root::before {
+  content: '' !important;
+  position: absolute !important;
+  left: 0 !important;
+  top: 50% !important;
+  transform: translateY(-50%) !important;
+  width: 3px !important;
+  height: 16px !important;
+  background-color: var(--border-medium) !important;
+  border-radius: 2px !important;
+}
+
+/* Dark theme overrides for all label types */
+[data-theme="dark"] label[for]::before,
+[data-theme="dark"] .form-section label::before,
+[data-theme="dark"] .ant-form-item-label > label::before,
+[data-theme="dark"] .MuiFormControl-root label::before,
+[data-theme="dark"] .MuiInputLabel-root::before,
+.dark label[for]::before,
+.dark .form-section label::before,
+.dark .ant-form-item-label > label::before,
+.dark .MuiFormControl-root label::before,
+.dark .MuiInputLabel-root::before {
+  background-color: var(--border-light) !important;
+}
+
+body {
+  background-color: var(--background-primary);
+  color: var(--text-primary);
+  font-family: 'AvenirNext-Regular', 'PingFang-Regular', ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  font-size: 15px;
+  line-height: 24px;
+  transition: background-color 0.3s ease, color 0.3s ease;
+  scrollbar-gutter: stable;
+}
+
+body::-webkit-scrollbar {
+  width: 8px;
+}
+
+body::-webkit-scrollbar-track {
+  background-color: var(--background-secondary);
+  border-radius: 0px;
+}
+
+body::-webkit-scrollbar-thumb {
+  background-color: var(--border-medium);
+  margin: 0;
+}
+
+.imageContainer {
+  width: 800px;
+  height: 400px;
+  overflow: hidden;
+}
+
+/* Material-UI Component Theme Integration */
+.MuiFormControl-root .MuiInputLabel-root {
+  color: var(--text-primary) !important;
+}
+
+.MuiFormControl-root .MuiOutlinedInput-root {
+  background-color: var(--background-primary) !important;
+  color: var(--text-primary) !important;
+}
+
+.MuiFormControl-root .MuiOutlinedInput-root fieldset {
+  border-color: var(--border-light) !important;
+}
+
+.MuiFormControl-root .MuiOutlinedInput-root:hover fieldset {
+  border-color: var(--text-primary) !important;
+}
+
+.MuiFormControl-root .MuiOutlinedInput-root.Mui-focused fieldset {
+  border-color: var(--text-primary) !important;
+}
+
+/* Ensure Select components maintain background color */
+.MuiSelect-select {
+  color: var(--text-primary) !important;
+  background-color: var(--background-primary) !important;
+}
+
+.MuiSelect-select:focus {
+  background-color: var(--background-primary) !important;
+}
+
+/* Ensure Menu components maintain background color */
+.MuiMenu-paper {
+  background-color: var(--background-primary) !important;
+  color: var(--text-primary) !important;
+  border: 1px solid var(--border-light) !important;
+}
+
+.MuiMenuItem-root {
+  background-color: var(--background-primary) !important;
+  color: var(--text-primary) !important;
+}
+
+.MuiMenuItem-root:hover {
+  background-color: var(--interactive-background-hover)) !important;
+}
+
+.MuiMenuItem-root.Mui-selected {
+  background-color: var(--interactive-background-hover)) !important;
+}
+
+/* Ensure FormControl maintains background color */
+.MuiFormControl-root {
+  background-color: var(--background-primary) !important;
+}
+
+.MuiFormControl-root .MuiInputBase-root {
+  background-color: var(--background-primary) !important;
+}
+
+/* Ensure Select dropdown maintains background color */
+.MuiPopover-root .MuiPaper-root {
+  background-color: var(--background-primary) !important;
+}
+
+/* Ensure focused states maintain background color */
+.MuiFormControl-root .MuiOutlinedInput-root.Mui-focused {
+  background-color: var(--background-primary) !important;
+}
+
+.MuiFormControl-root .MuiOutlinedInput-root.Mui-focused .MuiInputBase-input {
+  background-color: var(--background-primary) !important;
+}
+
+/* Ensure all form elements maintain background color */
+.MuiInputBase-root,
+.MuiInputBase-root.Mui-focused,
+.MuiInputBase-root.Mui-focused .MuiInputBase-input,
+.MuiSelect-root,
+.MuiSelect-root.Mui-focused,
+.MuiSelect-root.Mui-focused .MuiSelect-select {
+  background-color: var(--background-primary) !important;
+}
+
+.MuiTooltip-tooltip {
+  background-color: var(--background-primary) !important;
+  color: var(--text-primary) !important;
+  border: 1px solid var(--border-light) !important;
+}
+
+.imageWrapper {
+  width: 100%;
+  max-width: 100%;
+}
+
+.imageWrapper img {
+  object-fit: cover;
+  width: 100%;
+  height: 100%;
+}
+
+/* Simple theme utility classes */
+.text-theme-primary {
+  color: var(--text-primary);
+}
+
+.text-theme-secondary {
+  color: var(--text-secondary);
+}
+
+.bg-theme-primary {
+  background-color: var(--background-primary);
+}
+
+.bg-theme-secondary {
+  background-color: var(--background-secondary);
+}
+
+.border-theme {
+  border-color: var(--border-light);
+}
+
+/* Ensure all text elements use theme colors */
+h1, h2, h3, h4, h5, h6, p, span, div, label, input, textarea, select, button {
+  color: var(--text-primary);
+}
+
+/* Structural blocks only: div stays transparent for the hero overlay layer. */
+section, article, aside, header, footer, nav, main {
+  background-color: var(--background-primary);
+}
+
+/* Material-UI backdrop override */
+.MuiBackdrop-root {
+  background-color: rgba(0, 0, 0, 0.2);
+  backdrop-filter: blur(4px);
+}
+
+/* Material-UI Menu and Select overrides */
+.MuiMenu-root .MuiPaper-root {
+  background-color: var(--background-primary) !important;
+  color: var(--text-primary) !important;
+}
+
+.MuiSelect-select {
+  background-color: var(--background-primary) !important;
+  color: var(--text-primary) !important;
+}
+
+/* Simple drawer and header styles */
+.drawer-bg {
+  background-color: var(--background-primary);
+  opacity: 0.95;
+  backdrop-filter: blur(4px);
+}
+
+/* Custom thin black scrollbar utility */
+.scrollbar-thin-black {
+  scrollbar-width: thin; /* Firefox */
+  scrollbar-color: #000000 transparent; /* Firefox */
+}
+
+.scrollbar-thin-black::-webkit-scrollbar {
+  width: 3px;
+  height: 3px;
+}
+
+.scrollbar-thin-black::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.scrollbar-thin-black::-webkit-scrollbar-thumb {
+  background-color: #000000;
+}
+
+.header-bg {
+  background-color: var(--background-primary);
+  opacity: 0.95;
+  backdrop-filter: blur(4px);
+}
+
+/* Bottom bar styles */
+.bottom-bar {
+  background-color: var(--background-primary);
+  opacity: 0.95;
+  backdrop-filter: blur(4px);
+  border-top: 1px solid var(--border-light);
+}
+
+/* Theme transition styles */
+* {
+  transition: background-color 0.3s ease, color 0.3s ease, border-color 0.3s ease;
+}
+
+/* Ensure proper contrast in both themes */
+.text-black {
+  color: var(--text-primary) !important;
+}
+
+.text-white {
+  color: var(--text-primary) !important;
+}
+
+.bg-white {
+  background-color: var(--background-primary) !important;
+}
+
+.bg-black {
+  background-color: var(--background-primary) !important;
+}
+
+/* Loading animation override to prevent theme background interference */
+.loading-animation-override {
+  background: transparent !important;
+}
+
+/* Dark drawer override for TitleTextNavSimpleStyle */
+.dark-drawer .ant-drawer-content {
+  background-color: #000000 !important;
+  background: #000000 !important;
+}
+
+.dark-drawer .ant-drawer-content-wrapper {
+  background-color: #000000 !important;
+  background: #000000 !important;
+}
+
+.dark-drawer .ant-drawer-body {
+  background-color: #000000 !important;
+  background: #000000 !important;
+}
+
+.dark-drawer .ant-drawer-header {
+  background-color: #000000 !important;
+  background: #000000 !important;
+}
+
+/* More aggressive overrides */
+.dark-drawer .ant-drawer-content,
+.dark-drawer .ant-drawer-content-wrapper,
+.dark-drawer .ant-drawer-body,
+.dark-drawer .ant-drawer-header,
+.dark-drawer .ant-drawer-mask {
+  background-color: #000000 !important;
+  background: #000000 !important;
+}
+
+/* Override any Ant Design default backgrounds */
+.dark-drawer * {
+  background-color: transparent !important;
+}
+
+.dark-drawer .ant-drawer-content,
+.dark-drawer .ant-drawer-content-wrapper,
+.dark-drawer .ant-drawer-body {
+  background-color: #000000 !important;
+  background: #000000 !important;
+}
+
+/* Force black background on all drawer elements */
+.dark-drawer .ant-drawer-content,
+.dark-drawer .ant-drawer-content-wrapper,
+.dark-drawer .ant-drawer-body,
+.dark-drawer .ant-drawer-header,
+.dark-drawer .ant-drawer-mask {
+  background-color: #000000 !important;
+  background: #000000 !important;
+}
+
+/* Ensure proper text contrast in both themes for common component patterns */
+/* Day mode - white backgrounds with black text */
+.bg-white {
+  color: #000000 !important;
+}
+
+.bg-white * {
+  color: #000000 !important;
+}
+
+/* Night mode - black backgrounds with white text */
+[data-theme="dark"] .bg-black,
+.dark .bg-black {
+  color: #ffffff !important;
+}
+
+[data-theme="dark"] .bg-black *,
+.dark .bg-black * {
+  color: #ffffff !important;
+}
+
+/* Override any conflicting text colors */
+[data-theme="light"] .text-white,
+.light .text-white {
+  color: #000000 !important; /* Force black text in light mode even if text-white class is used */
+}
+
+[data-theme="dark"] .text-black,
+.dark .text-black {
+  color: #ffffff !important; /* Force white text in dark mode even if text-black class is used */
+}
+
+/* Form controls need a forced colour (UA styles fight the theme). Buttons are
+   deliberately NOT in this list: the base rule above already gives them
+   var(--text-primary), and forcing black with !important made every filled
+   button print black on black (it beat even inline styles). */
+[data-theme="light"] input,
+[data-theme="light"] textarea,
+[data-theme="light"] select,
+.light input,
+.light textarea,
+.light select {
+  color: #000000 !important;
+}
+
+[data-theme="dark"] input,
+[data-theme="dark"] textarea,
+[data-theme="dark"] select,
+.dark input,
+.dark textarea,
+.dark select {
+  color: #ffffff !important;
+}
+
+
+/* Custom tooltip styles for Radix UI - remove white backgrounds */
+.custom-image-tooltip {
+  background-color: rgba(0, 0, 0, 0.9) !important;
+  color: white !important;
+  border: none !important;
+  border-radius: 6px !important;
+  padding: 8px 12px !important;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3) !important;
+  font-size: 12px !important;
+  max-width: 300px !important;
+  z-index: 9999 !important;
+  position: relative !important;
+  display: block !important;
+}
+
+.tooltip-arrow {
+  fill: rgba(0, 0, 0, 0.9) !important;
+}
+
+/* Debug styles to make tooltip visible */
+.custom-image-tooltip {
+  border: 2px solid red !important;
+  background-color: red !important;
+  color: white !important;
+}
+
+/* Radix UI tooltip animations */
+.custom-image-tooltip[data-state='delayed-open'][data-side='top'] {
+  animation-name: slideDownAndFade !important;
+}
+
+.custom-image-tooltip[data-state='delayed-open'][data-side='right'] {
+  animation-name: slideLeftAndFade !important;
+}
+
+.custom-image-tooltip[data-state='delayed-open'][data-side='bottom'] {
+  animation-name: slideUpAndFade !important;
+}
+
+.custom-image-tooltip[data-state='delayed-open'][data-side='left'] {
+  animation-name: slideRightAndFade !important;
+}
+
+@keyframes slideUpAndFade {
+  from {
+    opacity: 0;
+    transform: translateY(2px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes slideRightAndFade {
+  from {
+    opacity: 0;
+    transform: translateX(-2px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+@keyframes slideDownAndFade {
+  from {
+    opacity: 0;
+    transform: translateY(-2px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes slideLeftAndFade {
+  from {
+    opacity: 0;
+    transform: translateX(2px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+/* Logo transparency fixes */
+.logo-container {
+  background: transparent !important;
+  background-color: transparent !important;
+}
+
+.logo-container img {
+  background: transparent !important;
+  background-color: transparent !important;
+}
+/* ─────────────────────────────────────────────────────────────────────────
+   Home — horizontal scroller (Bauhaus-style custom scrollbar)
+   The native OS scrollbar is replaced with a flat BLACK, square-cornered
+   track/thumb (no rounding), so it reads as a hard geometric rule.
+   ───────────────────────────────────────────────────────────────────────── */
+.hj-scroller {
+  scrollbar-width: thin;               /* Firefox */
+  scrollbar-color: #000 transparent;
+}
+.hj-scroller::-webkit-scrollbar {
+  height: 8px;
+  background: transparent;
+}
+.hj-scroller::-webkit-scrollbar-track {
+  background: transparent;
+  border-top: 1px solid rgba(0, 0, 0, 0.14);
+}
+.hj-scroller::-webkit-scrollbar-thumb {
+  background: #000;
+  border-radius: 0;
+}
+/* Dark theme: invert so the bar stays visible on a black page (white thumb). */
+.dark .hj-scroller {
+  scrollbar-color: #fff transparent;
+}
+.dark .hj-scroller::-webkit-scrollbar-track {
+  border-top: 1px solid rgba(255, 255, 255, 0.28);
+}
+.dark .hj-scroller::-webkit-scrollbar-thumb {
+  background: #fff;
+}
+
+/* ── Manager row actions (edit ✏️ / delete 🗑) ──────────────────────────────
+   Idle: soft grey. Hover: full opacity, slightly heavier stroke, and a short
+   "shake" so the small icons feel tappable (same effect as LianPuGalleryApp). */
+.manager-row-action {
+  /* 14px glyph, 28px hit area: padding grows the target, negative margin keeps
+     the layout unchanged. */
+  display: inline-flex; align-items: center; justify-content: center;
+  min-width: 28px; min-height: 28px; padding: 7px; margin: -7px;
+  color: currentColor; opacity: 0.6;
+  text-decoration: none;
+  transition: opacity 0.15s ease, color 0.15s ease;
+}
+
+.manager-row-action:hover,
+.manager-row-action:focus-visible {
+  opacity: 1;
+  color: var(--text-primary) !important;
+}
+
+.manager-row-action:hover svg,
+.manager-row-action:focus-visible svg {
+  stroke-width: 2.2;
+  animation: manager-row-action-shake 0.34s ease-in-out;
+}
+
+.manager-row-action:active svg {
+  transform: scale(0.92);
+}
+
+@keyframes manager-row-action-shake {
+  0%   { transform: rotate(0deg); }
+  20%  { transform: rotate(-9deg); }
+  40%  { transform: rotate(8deg); }
+  60%  { transform: rotate(-5deg); }
+  80%  { transform: rotate(3deg); }
+  100% { transform: rotate(0deg); }
+}
+
+/* ==========================================================================
+   Manager action buttons — one hover language everywhere
+   Rest: no frame. Hover: label darkens, 1px underline wipes in, lifts 1px.
+   No fill, no bold reflow, no shake.
+   ========================================================================== */
+.mgr-btn,
+.mgr-hover {
+  position: relative;
+  transition: background-color .18s ease, color .18s ease,
+              border-color .18s ease, font-weight .15s ease;
+  -webkit-tap-highlight-color: transparent;
+}
+/* Archive button: mono caps, one hairline frame, inverts on hover. */
+.mgr-btn, .mgr-btn .mgr-btn-label { display: inline-flex; align-items: center; gap: 6px; background: none; }
+.mgr-btn {
+  justify-content: center; padding: 10px 16px; border: 1px solid var(--color-fg) !important; border-radius: 0;
+  background: transparent !important; color: var(--color-fg) !important; text-decoration: none;
+  font-family: var(--font-mono, ui-monospace, Menlo, monospace) !important; font-size: 10.5px;
+  letter-spacing: 0.16em; text-transform: uppercase;
+  transition: background-color .2s ease, color .2s ease, border-color .2s ease;
+}
+.mgr-btn:hover, .mgr-btn:focus-visible {
+  background: var(--color-fg) !important; color: var(--color-bg) !important; border-color: var(--color-fg) !important;
+}
+.mgr-hover::after {
+  content: "";
+  position: absolute;
+  left: 18%;
+  right: 18%;
+  bottom: 7px;
+  height: 1px;
+  background: currentColor;
+  transform: scaleX(0);
+  transform-origin: center;
+  transition: transform .32s cubic-bezier(.22,1,.36,1);
+  pointer-events: none;
+}
+.mgr-hover:hover:not(:disabled),
+.mgr-hover:focus-visible:not(:disabled) {
+  background: #000000 !important;
+  color: #ffffff !important;
+  border-color: #000000 !important;
+  font-weight: 700 !important;
+}
+.mgr-hover:hover:not(:disabled)::after,
+.mgr-hover:focus-visible:not(:disabled)::after {
+  transform: scaleX(1);
+  animation: mgrBtnNudge .42s cubic-bezier(.36,.07,.19,.97);
+}
+@keyframes mgrBtnNudge {
+  0%, 100% { transform: translateX(0); }
+  20% { transform: translateX(-1.6px); }
+  40% { transform: translateX(1.4px); }
+  60% { transform: translateX(-1px); }
+  80% { transform: translateX(.8px); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .mgr-btn:hover .mgr-btn-label,
+  .mgr-hover:hover::after { animation: none; }
+}
+
+/* Manager list rows — the title reacts to hovering anywhere on the row. */
+.mgr-row-link { cursor: pointer; }
+.mgr-row-link .mgr-row-title,
+.mgr-row-article .mgr-row-title {
+  background-image: linear-gradient(currentColor, currentColor);
+  background-repeat: no-repeat;
+  background-position: 0 100%;
+  background-size: 0% 1px;
+  transition: background-size .32s cubic-bezier(.22,1,.36,1),
+              font-weight .15s ease, opacity .18s ease;
+}
+.mgr-row-link:hover .mgr-row-title,
+.mgr-row-link:focus-visible .mgr-row-title,
+.mgr-row-article:hover .mgr-row-title {
+  color: #000000 !important;
+  font-weight: 800 !important;
+  opacity: 1;
+  background-size: 100% 1px;
+  animation: mgrBtnNudge .42s cubic-bezier(.36,.07,.19,.97);
+}
+@media (prefers-reduced-motion: reduce) {
+  .mgr-row-link:hover .mgr-row-title { animation: none; }
+}
+
+/* Row edit / delete icons — bold ink + shake on hover. */
+.manager-row-action {
+  transition: color .15s ease, transform .15s ease;
+  color: #000000;
+}
+.manager-row-action:hover,
+.manager-row-action:focus-visible {
+  color: #000000 !important;
+}
+.manager-row-action:hover svg,
+.manager-row-action:focus-visible svg {
+  stroke-width: 2.6;
+  animation: mgrBtnNudge .42s cubic-bezier(.36,.07,.19,.97);
+}
+
+/* Nav solid CTA (Archive) — underline sweep + shake + bold on hover. */
+.mgr-nav-cta.mgr-nav-cta .mgr-nav-cta-label {
+  /* beat the `.text-black *` theme reset so the solid CTA keeps white text */
+  color: inherit !important;
+}
+.mgr-nav-cta-label {
+  display: inline-block;
+  background-image: linear-gradient(currentColor, currentColor);
+  background-repeat: no-repeat;
+  background-position: 0 100%;
+  background-size: 0% 1px;
+  transition: background-size .32s cubic-bezier(.22,1,.36,1),
+              font-weight .15s ease;
+}
+.mgr-nav-cta:hover,
+.mgr-nav-cta:focus-visible {
+  /* keep the box at full ink instead of dimming to 0.78 */
+  opacity: 1 !important;
+}
+.mgr-nav-cta:hover .mgr-nav-cta-label,
+.mgr-nav-cta:focus-visible .mgr-nav-cta-label {
+  font-weight: 700;
+  background-size: 100% 1px;
+  animation: mgrBtnNudge .42s cubic-bezier(.36,.07,.19,.97);
+}
+@media (prefers-reduced-motion: reduce) {
+  .mgr-nav-cta:hover .mgr-nav-cta-label { animation: none; }
+}
+
+/* Skip link: visually hidden until focused, then a normal control. */
+.skip-link {
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 1400;
+  /* Hidden by clipping, not by a transform: an anchor that some page's styles
+     leave as an inline box ignores transforms entirely, so translateY(-120%)
+     did nothing there and the link sat on top of the manager menu button. */
+  clip-path: inset(50%);
+  opacity: 0;
+  pointer-events: none;
+  background: var(--color-bg);
+  color: var(--color-fg);
+  border: 1px solid var(--color-fg);
+  padding: 8px 14px;
+  font-family: AndaleMono, monospace;
+  font-size: var(--font-size-xs);
+  text-decoration: none;
+}
+.skip-link:focus,
+.skip-link:focus-visible {
+  clip-path: none;
+  opacity: 1;
+  pointer-events: auto;
+}
+.mgr-row-title { font-size: 17px !important; font-weight: 400 !important; letter-spacing: -.015em; }
+[data-gs-scope="manager"] .mgr-row-article { transition: background-color .3s ease; }
+[data-gs-scope="manager"] .mgr-row-article:hover { background-color: var(--surface-hover-soft); }
+[data-gs-scope="manager"] .mgr-row-article img { filter: grayscale(1); transition: filter .5s ease; }
+[data-gs-scope="manager"] .mgr-row-article:hover img { filter: grayscale(0); }
+
+/* Manager drawer: numbered groups, black/white underline (no fill). */
+.msn-body { counter-reset: msn; }
+.msn-body .msn-group-text::before {
+  counter-increment: msn;
+  content: counter(msn, decimal-leading-zero);
+  margin-right: 10px;
+  font-variant-numeric: tabular-nums;
+  opacity: 0.45;
+}
+[data-gs-scope="manager"] .msn-link[aria-current="page"] { font-weight: 600; }
+[data-gs-scope="manager"] .msn-link:hover { background: transparent !important; text-decoration: underline; text-underline-offset: 3px; }
+[data-gs-scope="manager"] .msn-link:hover .msn-link-text { font-weight: 700; }
+
+/* Manager catalogue cards: monochrome media, colour on hover. */
+[data-card-id] img { filter: grayscale(1); transition: filter .5s ease; }
+[data-card-id]:hover img { filter: grayscale(0); }
+
+/* Reusable close button: X. No border, no hover box — rotate + bold only. */
+.ui-close { display: inline-flex; align-items: center; justify-content: center; width: 34px; height: 34px; border: 0; background: none; cursor: pointer; color: var(--ink); transition: transform .3s ease; }
+.ui-close:hover, .ui-close:focus-visible { transform: rotate(90deg); font-weight: 700; outline: none; border: 0; background: none; }
+
+/* ===== tokens.css (merged) ===== */
+/* Design tokens - the only place a skin is defined.
+  
+   Contract (docs/architecture/STYLE_SWAP_CONTRACT.md):
+   - components read var(--*) and never a raw hex/rgba literal;
+   - a new colour/size is added here first, then used;
+   - editing this file alone must be enough to re-skin the site.
+   
+   The gate scripts/check-style-swap.mjs fails when new literals appear
+   outside the allowed files, so the contract cannot rot silently. */
+:root {
+  /* text / surface */
+  --color-fg: #000000;
+  --color-bg: #ffffff;
+  --color-muted: #4a4a4a;
+  --color-danger: #c0392b;
+  --color-success: #2e7d32;
+  --color-warning: #ed6c02;
+  --color-info: #0288d1;
+
+  /* the image-hover preview uses its own red accent, not the danger colour */
+  --accent-red: #c82828;
+  --accent-red-strong: #8a1c1c;
+
+  /* alert surfaces: a tint + a hairline of the same hue, one edit per severity */
+  --tint-success: color-mix(in srgb, var(--color-success) 8%, transparent);
+  --tint-success-strong: color-mix(in srgb, var(--color-success) 12%, transparent);
+  --line-success: color-mix(in srgb, var(--color-success) 20%, transparent);
+  --tint-danger: color-mix(in srgb, var(--color-danger) 8%, transparent);
+  --tint-danger-strong: color-mix(in srgb, var(--color-danger) 12%, transparent);
+  --line-danger: color-mix(in srgb, var(--color-danger) 20%, transparent);
+  --tint-warning: color-mix(in srgb, var(--color-warning) 8%, transparent);
+  --tint-warning-strong: color-mix(in srgb, var(--color-warning) 12%, transparent);
+  --line-warning: color-mix(in srgb, var(--color-warning) 20%, transparent);
+  --tint-info: color-mix(in srgb, var(--color-info) 8%, transparent);
+  --tint-info-strong: color-mix(in srgb, var(--color-info) 12%, transparent);
+  --line-info: color-mix(in srgb, var(--color-info) 20%, transparent);
+  --color-border: #000000;
+
+  /* muted text steps: the manager UI dims text by hand; these keep the ratios */
+  --fg-80: color-mix(in srgb, var(--color-fg) 80%, transparent);
+  --fg-55: color-mix(in srgb, var(--color-fg) 55%, transparent);
+  --fg-50: color-mix(in srgb, var(--color-fg) 50%, transparent);
+  --fg-45: color-mix(in srgb, var(--color-fg) 45%, transparent);
+  --fg-35: color-mix(in srgb, var(--color-fg) 35%, transparent);
+  --fg-06: color-mix(in srgb, var(--color-fg) 6%, transparent);
+
+  /* derived tones: one change here re-tones every hairline and surface */
+  --hairline: color-mix(in srgb, var(--color-fg) 12%, transparent);
+  --hairline-quarter: color-mix(in srgb, var(--color-fg) 25%, transparent);
+  --hairline-stronger: color-mix(in srgb, var(--color-fg) 35%, transparent);
+  --hairline-mid: color-mix(in srgb, var(--color-fg) 18%, transparent);
+
+  /* veils: a surface at partial opacity (zoom backdrop, floating controls) */
+  --veil-page: color-mix(in srgb, var(--color-bg) 90%, transparent);
+  --veil-panel: color-mix(in srgb, var(--color-bg) 50%, transparent);
+  --hairline-strong: color-mix(in srgb, var(--color-fg) 30%, transparent);
+  --surface-1: color-mix(in srgb, var(--color-fg) 4%, var(--color-bg));
+  --surface-2: color-mix(in srgb, var(--color-fg) 8%, var(--color-bg));
+
+  /* elevation + scrim: black-based, so they stay in tokens too */
+  --scrim: rgba(0, 0, 0, 0.5);
+  --scrim-strong: rgba(0, 0, 0, 0.85);
+  --shadow-modal: 0 20px 60px rgba(0, 0, 0, 0.3);
+  --shadow-alert: 0 8px 32px rgba(0, 0, 0, 0.1);
+  --shadow-alert-sm: 0 2px 8px rgba(0, 0, 0, 0.1);
+  --shadow-pressed: 0 1px 6px rgba(0, 0, 0, 0.14);
+  --shadow-dialog: 0 8px 32px 0 rgba(0, 0, 0, 0.12);
+  --shadow-dropdown: 2px 2px 10px rgba(0, 0, 0, 0.1);
+  --scrim-dialog: rgba(0, 0, 0, 0.4);
+
+  /* hover tints for menu rows */
+  --surface-hover: color-mix(in srgb, var(--color-fg) 6%, var(--color-bg));
+  --surface-hover-soft: color-mix(in srgb, var(--color-fg) 4%, var(--color-bg));
+
+  /* icon scale */
+  --icon-xl: 30px;
+  --shadow-panel: 0 6px 18px rgba(0, 0, 0, 0.1);
+  --shadow-drawer: 2px 0 12px rgba(0, 0, 0, 0.15);
+
+  /* spacing scale */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 16px;
+  --space-4: 24px;
+  --space-5: 32px;
+
+  /* type scale */
+  --font-size-3xs: 10px;
+  --font-size-2xs: 10.5px;
+  --font-size-xs: 11px;
+  --font-size-xs-plus: 11.5px; /* half-step: the manager's dense rows use it */
+  --font-size-sm: 12px;
+  --font-size-sm-plus: 12.5px; /* order rows: one notch above body */
+  --font-size-base: 14px;
+  --font-size-md: 15px;
+  --font-size-md-plus: 16px;
+  --font-size-lg: 18px;
+  --font-size-xl: 22px;
+  --font-size-xl-plus: 26px; /* page h1 in manager screens */
+  --font-size-2xl: 28px;
+  --font-size-hero: 34px;
+  --font-size-fine: 13px;
+  --font-size-fine-plus: 13.5px;
+  --font-size-lg-plus: 19px;
+
+  /* icon sizes (MUI sx fontSize) */
+  --icon-sm: 18px;
+  --icon-md: 20px;
+  --icon-lg: 22px;
+
+  /* shape */
+  --radius-0: 0px;
+  --radius-2: 2px;
+  --radius-6: 6px;
+  --radius-8: 8px;
+  --radius-pill: 999px;
+
+  /* motion (mirrors motionSettings.js for CSS-only effects) */
+  --ease-out-soft: cubic-bezier(0.22, 1, 0.36, 1);
+  --dur-fast: 0.15s;
+  --dur-base: 0.28s;
+}
+
+[data-theme='dark'] {
+  --color-fg: #ffffff;
+  --color-bg: #000000;
+  --color-muted: #b5b5b5;
+  --color-border: #ffffff;
+  --color-danger: #ff6b5a;
+}
+
+
+/* manager palette (:root) - the ONE global source for manager scoped CSS.
+   (ui/tokens/themes/editorial.css defines the same names under .theme-editorial,
+    which only applies inside that theme wrapper; manager pages need :root.) */
+:root{
+  --ink:#0a0a0a; --paper:#fff; --mute:#8c8c8c; --soft:#bdbdbd; --line:#e8e8e8; --wash:#f7f7f7;
+}
+
+
+/* ===== touch.css (merged) ===== */
+/* Touch-only sizing.
+   On pointer devices the dense controls are fine; on touch they fall under the
+   44px guideline. This file widens only the known-small controls and only where
+   hover does not exist, so the desktop layout is untouched. */
+
+@media (hover: none) {
+  .mgr-tap {
+    width: 44px !important;
+    height: 44px !important;
+  }
+
+  /* Manager toolbar text buttons (NEW / BATCH EDIT / EXPORT…) render 30px tall
+     with a mouse; on a phone they were the smallest targets on the page. */
+  .mgr-btn,
+  .mgr-dropdown-trigger,
+  .mgr-action-btn {
+    min-height: 44px !important;
+  }
+
+  /* Cards/List view switch is a 42×30 icon pair. */
+  .mgr-view-btn {
+    min-width: 44px !important;
+    min-height: 44px !important;
+  }
+
+  /* Side-nav rows are 27px tall links; padding grows the tap area without
+     changing the row layout or the hover underline geometry. */
+  .msn-link {
+    padding-top: 8px !important;
+    padding-bottom: 8px !important;
+  }
+
+  /* Footer menu links are 27px tall text rows; 40px keeps them comfortable
+     without turning the footer into a scroll wall. */
+  .mgr-footer-link {
+    display: flex !important;
+    align-items: center;
+    min-height: 40px;
+  }
+}
+
+
+/* Selection circles are hover-revealed on pointer devices; on touch there is no
+   hover, so keep them visible. */
+@media (hover: none) {
+  .row-select,
+  .grp-select {
+    opacity: 1 !important;
+  }
+}
+
+
+/* ===== reveal.css (merged) ===== */
+/* reveal.css — page-entry motion that needs no per-component wiring.
+   Scroll-triggered reveals live in components/animations/gsap; this file only
+   covers the "text arrives" moment: headings and first paragraphs rise a few
+   pixels and fade in once, so a page never snaps into place.
+
+   Rules kept here on purpose:
+   - only transform + opacity animate (compositor only, no layout work);
+   - everything is disabled under prefers-reduced-motion;
+   - the animation is short (<= 700ms) and never delays reading. */
+
+@keyframes doc-rise {
+  from { opacity: 0; transform: translate3d(0, 10px, 0); }
+  to   { opacity: 1; transform: translate3d(0, 0, 0); }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  main h1,
+  main h2,
+  main h3 {
+    animation: doc-rise 0.62s cubic-bezier(0.22, 1, 0.36, 1) both;
+  }
+
+  /* Second and third headings arrive a beat later, so a list of sections
+     reads as a sequence instead of a wall. */
+  main h2:nth-of-type(2) { animation-delay: 0.06s; }
+  main h3:nth-of-type(2) { animation-delay: 0.06s; }
+
+  /* The first paragraph of a section follows its heading. */
+  main section > p:first-of-type {
+    animation: doc-rise 0.7s cubic-bezier(0.22, 1, 0.36, 1) 0.08s both;
+  }
+}
+
+/* Opt-in helper for content rendered outside <main> (drawers, modals). */
+.reveal-fade-up {
+  animation: doc-rise 0.6s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .reveal-fade-up { animation: none; }
+}
+
+
+/* ===== hover.css (merged) ===== */
+/* hover.css — one hover language for the manager.
+
+   The rule the owner asked for, in code:
+     - no element ever paints a grey / tinted background on hover;
+     - every link, nav row and button draws a hairline that runs left -> right;
+     - the label shakes once and goes bold, so the reply is felt, not just seen.
+
+   GSAP drives the line (--gs-ul 0 -> 1, power3.out) and the shake; the CSS here
+   only defines where the line lives. Scoped to [data-gs-scope="manager"], which
+   HoverMotion sets, so the public site keeps its own motion. */
+
+[data-gs-scope="manager"] {
+  --gs-ul: 0;
+}
+
+[data-gs-scope="manager"] a:hover,
+[data-gs-scope="manager"] button:hover,
+[data-gs-scope="manager"] [role="button"]:hover,
+[data-gs-scope="manager"] [role="menuitem"]:hover,
+[data-gs-scope="manager"] [role="option"]:hover,
+[data-gs-scope="manager"] .MuiMenuItem-root:hover,
+[data-gs-scope="manager"] .MuiListItemButton-root:hover,
+[data-gs-scope="manager"] .MuiPaginationItem-root:hover,
+[data-gs-scope="manager"] .MuiIconButton-root:hover,
+[data-gs-scope="manager"] .MuiButtonBase-root:hover {
+  background-color: transparent !important;
+  background-image: none !important;
+  box-shadow: none !important;
+}
+
+/* No exceptions: every manager surface, sidebar included, keeps a transparent
+   background on hover. Sidebar rows show the hairline on their label instead. */
+
+/* The running hairline. Position/scale only: the compositor does the work. */
+[data-gs-hover] {
+  position: relative;
+}
+
+[data-gs-hover]::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: -1px;
+  height: 1px;
+  background: currentColor;
+  transform: scaleX(var(--gs-ul, 0));
+  transform-origin: left center;
+  pointer-events: none;
+  /* The line exists only while the pointer is on the element. Without this an
+     interrupted leave (fast exit, drawer closing, touch) could leave a line
+     behind, which is exactly what a stuck underline looks like. */
+  opacity: 0;
+}
+
+/* Icon-only controls: no words, so no hairline. The glyph thickens and shakes
+   once instead — the same response the card actions use. */
+[data-gs-icon]::after {
+  display: none;
+}
+
+[data-gs-icon] svg {
+  transition: stroke-width 0.12s ease;
+}
+
+[data-gs-icon]:hover svg,
+[data-gs-icon]:focus-visible svg {
+  stroke-width: 2.6;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  [data-gs-icon]:hover svg,
+  [data-gs-icon]:focus-visible svg {
+    animation: gs-icon-shake 0.34s ease-in-out;
+  }
+}
+
+@keyframes gs-icon-shake {
+  0%   { transform: rotate(0deg); }
+  20%  { transform: rotate(-9deg); }
+  40%  { transform: rotate(8deg); }
+  60%  { transform: rotate(-5deg); }
+  80%  { transform: rotate(3deg); }
+  100% { transform: rotate(0deg); }
+}
+
+/* Toolbar text buttons (NEW / BATCH EDIT / EXPORT…) already draw their own line:
+   the label's background-image wipes in from 0 to 100%. Adding the global bar on
+   top painted a second line a few px lower. */
+[data-gs-hover]:has(.mgr-btn-label)::after,
+[data-gs-hover].mgr-btn::after {
+  display: none;
+}
+
+/* Drawer rows are full-width flex links: a full-width line runs under the
+   scrollbar gutter and reads as "longer than the box". Those rows put the line
+   on their label instead, so it can never exceed the row. */
+[data-gs-hover]:has(.msn-link-text)::after {
+  display: none;
+}
+
+/* Drawer group headers (ABOUT / CONTENT / MEDIA) work the same way: the line
+   belongs under the words, never across the full row. */
+[data-gs-hover]:has(.msn-group-text)::after {
+  display: none;
+}
+
+/* Menu rows (filter dropdowns, batch dropdowns) have no label span of their
+   own. HoverMotion wraps their text in .gs-line-target so the line measures the
+   words, not the row - otherwise it spans the whole panel and looks "too long". */
+[data-gs-hover][data-gs-line="text"]::after {
+  display: none;
+}
+
+[data-gs-hover][data-gs-line="text"] .gs-line-target {
+  position: relative;
+  display: inline-block;
+  max-width: 100%;
+}
+
+[data-gs-hover][data-gs-line="text"] .gs-line-target::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: -2px;
+  height: 1px;
+  background: currentColor;
+  transform: scaleX(var(--gs-ul, 0));
+  transform-origin: left center;
+  pointer-events: none;
+  opacity: 0;
+}
+
+[data-gs-hover] .msn-group-text {
+  position: relative;
+  display: inline-block;
+}
+
+[data-gs-hover] .msn-group-text::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: -4px;
+  height: 1px;
+  background: currentColor;
+  transform: scaleX(var(--gs-ul, 0));
+  transform-origin: left center;
+  pointer-events: none;
+  opacity: 0;
+}
+
+/* Dropdown / menu panels scroll: their right edge belongs to the scrollbar, so
+   a full-width line appears to run "past the box" and leaves a blank strip.
+   Keep the line inside the panel by insetting it from that edge. */
+[role="listbox"] [data-gs-hover]::after,
+[role="menu"] [data-gs-hover]::after,
+[role="listbox"] [data-gs-hover] .msn-link-text::after {
+  /* scrollbar-gutter: stable reserves the lane even when the list fits, so the
+     line keeps 16px clear of it on every row. */
+  right: 16px;
+}
+
+[data-gs-hover] .msn-link-text {
+  position: relative;
+}
+
+[data-gs-hover] .msn-link-text::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: -4px;
+  height: 1px;
+  background: currentColor;
+  transform: scaleX(var(--gs-ul, 0));
+  transform-origin: left center;
+  pointer-events: none;
+  opacity: 0;
+}
+
+[data-gs-hover].gs-hovering::after,
+[data-gs-hover].gs-hovering .msn-link-text::after {
+  opacity: 0.9;
+}
+
+[data-gs-hover].gs-hovering .msn-group-text::after {
+  opacity: 0.9;
+}
+
+[data-gs-hover].gs-hovering .gs-line-target::after {
+  opacity: 0.9;
+}
+
+/* Bold is a class, not an animated weight: animating font-weight reflows text.
+   !important because nav rows set their weight inline (active/normal). */
+[data-gs-hover].gs-hovering,
+[data-gs-hover].gs-hovering * {
+  font-weight: 700 !important;
+}
+
+/* motionSettings.js -> MOTION.hover.bold = false adds this class instead,
+   keeping the line and the shake but leaving the label weight alone. */
+[data-gs-hover].gs-no-bold,
+[data-gs-hover].gs-no-bold * {
+  font-weight: inherit !important;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  [data-gs-hover]::after {
+    transform: scaleX(0);
+    transition: none;
+  }
+  [data-gs-hover] .msn-link-text::after {
+    transform: scaleX(0);
+  }
+}
+
+
+/* Hover hints for manager controls ([data-tip]) are rendered by
+   ManagerTooltipLayer, a single fixed layer below the control. */

@@ -1,0 +1,1245 @@
+{
+  "title": {
+    "en": "Manager User Guide",
+    "cn": "后台使用指南"
+  },
+  "subtitle": {
+    "en": "Quick start, a collection map, then every interface pattern. What to type is up to you.",
+    "cn": "快速上手、集合索引，再到每个界面操作。填什么你自己定。"
+  },
+  "badge": {
+    "en": "Guide",
+    "cn": "指南"
+  },
+  "searchPlaceholder": {
+    "en": "Search chapters or keywords…",
+    "cn": "搜章节或关键词…"
+  },
+  "noResults": {
+    "en": "Nothing matches that.",
+    "cn": "没有匹配的章节。"
+  },
+  "backLabel": {
+    "en": "Contents",
+    "cn": "目录"
+  },
+  "updated": "2026-12-03",
+  "parts": [
+    {
+      "id": "start",
+      "title": {
+        "en": "Getting started",
+        "cn": "开始"
+      }
+    },
+    {
+      "id": "content",
+      "title": {
+        "en": "Content",
+        "cn": "内容"
+      }
+    },
+    {
+      "id": "settings",
+      "title": {
+        "en": "Settings",
+        "cn": "设置"
+      }
+    },
+    {
+      "id": "help",
+      "title": {
+        "en": "Help",
+        "cn": "帮助"
+      }
+    }
+  ],
+  "sections": [
+    {
+      "id": "quick-start",
+      "group": "start",
+      "icon": "check",
+      "title": {
+        "en": "First 10 minutes",
+        "cn": "前 10 分钟"
+      },
+      "summary": {
+        "en": "Log in, add one artwork, see it live.",
+        "cn": "登录、加一件作品、在站点看到它。"
+      },
+      "blocks": [
+        {
+          "type": "steps",
+          "items": [
+            {
+              "en": "Open /manager and draw the pattern lock. You land on the Artwork list.",
+              "cn": "打开 /manager，画图案锁，进入作品列表。"
+            },
+            {
+              "en": "Click + New (top right). Upload a cover (WEBP, 800KB or less), fill Title, Artist, Year, Type, then Submit.",
+              "cn": "点右上角 + 新建。上传封面（WEBP，不超过 800KB），填标题、艺术家、年份、类型，然后提交。"
+            },
+            {
+              "en": "The work shows in the list at once. It appears on /artworks when the public site is live (Site Meta → Under construction is off).",
+              "cn": "作品立刻出现在列表里；公开站点在线时（站点信息 → 网站施工中 关闭）会出现在 /artworks。"
+            },
+            {
+              "en": "Forms need Submit to take effect; other edits (order, batch, Excel) save themselves.",
+              "cn": "表单要提交才生效；其它编辑（排序、批量、Excel）会自己保存。"
+            }
+          ]
+        },
+        {
+          "type": "note",
+          "tone": "tip",
+          "text": {
+            "en": "Reopen this guide any time from the Guide tab on the right edge.",
+            "cn": "随时点右侧的「指南」标签重新打开这份帮助。"
+          }
+        },
+        {
+          "type": "note",
+          "tone": "tip",
+          "text": {
+            "en": "Press Cmd/Ctrl+K anywhere in the manager to search pages and actions.",
+            "cn": "在管理器任意位置按 Cmd/Ctrl+K，可搜索页面和动作。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "start",
+      "group": "start",
+      "icon": "book",
+      "title": {
+        "en": "Getting around",
+        "cn": "进入与页面"
+      },
+      "summary": {
+        "en": "Login, menus, list pages, delete.",
+        "cn": "登录、菜单、列表页、删除。"
+      },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": {
+            "en": "The manager is at /manager. Pattern lock, then you're on the artwork list. Menu top-left, language top-right, Guide on the right edge.",
+            "cn": "后台在 /manager。过了图案锁直接进作品列表。菜单在左上，语言切换在右上，指南在右侧。"
+          }
+        },
+        {
+          "type": "list",
+          "items": [
+            {
+              "en": "Every collection page has the same shape: a title with live stats, the toolbar (New, Batch edit, Excel edit, Export CSV, Reorder…), a search row, then grouping and filters, then the records.",
+              "cn": "所有内容页结构一样：标题加实时统计、工具栏（新建、批量编辑、Excel 编辑、导出 CSV、排序…）、搜索行，再是分组和筛选，最后是记录。"
+            },
+            {
+              "en": "Click a card title to edit. Delete is at the bottom of the card and asks first.",
+              "cn": "点卡片标题进编辑。删除在卡片底部，会先确认。"
+            },
+            {
+              "en": "Search covers that page's main fields. Grouping and filters vary; use clear filters to get everything back.",
+              "cn": "搜索只查当前页的主要字段。分组和筛选因页而异，用“清除筛选”回到全部。"
+            },
+            {
+              "en": "List view is tighter. Click a row to expand every field.",
+              "cn": "列表视图更紧凑，点一行展开全部字段。"
+            },
+            {
+              "en": "Hover any button or icon for a one-line explanation. The hint sits under the control and follows the interface language.",
+              "cn": "鼠标停在任意按钮或图标上，会出现一行说明；提示总在控件下方，并跟随界面语言。"
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "src": "/guide/manager-list-buttons.png",
+          "alt": {
+            "en": "Top of the artwork list: live stats, then the toolbar — Excel edit, Batch edit, Export CSV, Reorder, New.",
+            "cn": "作品列表顶部：实时统计，然后是工具栏——Excel 编辑、批量编辑、导出 CSV、排序、新建。"
+          },
+          "caption": {
+            "en": "Top of the artwork list: live stats, then the toolbar — Excel edit, Batch edit, Export CSV, Reorder, New.",
+            "cn": "作品列表顶部：实时统计，然后是工具栏——Excel 编辑、批量编辑、导出 CSV、排序、新建。"
+          },
+          "maxWidth": 620
+        },
+        {
+          "type": "note",
+          "tone": "warning",
+          "text": {
+            "en": "Submit before you leave. There is no undo.",
+            "cn": "改完点提交。没保存就退出，改动会丢。没有撤销。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "collections",
+      "group": "start",
+      "icon": "grid",
+      "title": {
+        "en": "What each collection is",
+        "cn": "每个集合是干什么的"
+      },
+      "summary": {
+        "en": "A one-line map of the manager.",
+        "cn": "管理器菜单一览。"
+      },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": {
+            "en": "Every collection works the same way (list, create, edit, batch, order). Here is what each one holds:",
+            "cn": "每个集合的操作都一样（列表、新建、编辑、批量、排序）。各自装什么："
+          }
+        },
+        {
+          "type": "table",
+          "head": [
+            {
+              "en": "Collection",
+              "cn": "集合"
+            },
+            {
+              "en": "Holds",
+              "cn": "装什么"
+            },
+            {
+              "en": "Public page",
+              "cn": "公开页面"
+            }
+          ],
+          "rows": [
+            [
+              {
+                "en": "About",
+                "cn": "关于"
+              },
+              {
+                "en": "artist profile: bio, CV sections, portrait, PDF",
+                "cn": "艺术家资料：简介、简历分区、肖像、PDF"
+              },
+              {
+                "en": "/about",
+                "cn": "/about"
+              }
+            ],
+            [
+              {
+                "en": "Artwork",
+                "cn": "作品"
+              },
+              {
+                "en": "the works: cover, title, artist, type, medium, year",
+                "cn": "作品：封面、标题、艺术家、类型、材质、年份"
+              },
+              {
+                "en": "/artworks",
+                "cn": "/artworks"
+              }
+            ],
+            [
+              {
+                "en": "Exhibition",
+                "cn": "展览"
+              },
+              {
+                "en": "shows: dates, works, cover",
+                "cn": "展览：日期、作品、封面"
+              },
+              {
+                "en": "/exhibitions",
+                "cn": "/exhibitions"
+              }
+            ],
+            [
+              {
+                "en": "Event",
+                "cn": "活动"
+              },
+              {
+                "en": "news and events",
+                "cn": "新闻与活动"
+              },
+              {
+                "en": "/news",
+                "cn": "/news"
+              }
+            ],
+            [
+              {
+                "en": "Resume",
+                "cn": "简历"
+              },
+              {
+                "en": "CV entries",
+                "cn": "简历条目"
+              },
+              {
+                "en": "/resume",
+                "cn": "/resume"
+              }
+            ],
+            [
+              {
+                "en": "Artist Contact",
+                "cn": "联系艺术家"
+              },
+              {
+                "en": "contact details shown to visitors",
+                "cn": "展示给访客的联系方式"
+              },
+              {
+                "en": "/contact",
+                "cn": "/contact"
+              }
+            ],
+            [
+              {
+                "en": "Image",
+                "cn": "图库"
+              },
+              {
+                "en": "the media library: every image used above",
+                "cn": "媒体库：上面各处用到的所有图片"
+              },
+              {
+                "en": "—",
+                "cn": "—"
+              }
+            ],
+            [
+              {
+                "en": "Video / Web / Writing / Bibliography / Series",
+                "cn": "视频 / 网页 / 写作 / 文献 / 系列"
+              },
+              {
+                "en": "extra material tied to a work or show",
+                "cn": "挂在作品或展览上的附加内容"
+              },
+              {
+                "en": "(inline)",
+                "cn": "（内嵌）"
+              }
+            ],
+            [
+              {
+                "en": "Enquiries",
+                "cn": "咨询"
+              },
+              {
+                "en": "messages from the contact form",
+                "cn": "联系表单收到的消息"
+              },
+              {
+                "en": "— (inbox)",
+                "cn": "—（收件箱）"
+              }
+            ]
+          ]
+        },
+        {
+          "type": "note",
+          "tone": "info",
+          "text": {
+            "en": "Enquiries is an inbox, not content you author; it may be hidden from the nav.",
+            "cn": "咨询是收件箱，不是你编辑的内容；它可能不在菜单里显示。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "about-page",
+      "group": "content",
+      "icon": "user",
+      "title": {
+        "en": "About & CV",
+        "cn": "关于与简历"
+      },
+      "summary": {
+        "en": "Bio paragraphs, CV sections, portrait, PDF.",
+        "cn": "简介段落、简历分区、肖像、PDF。"
+      },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": {
+            "en": "About is the artist profile (/about). Each entry is one person: a portrait, a caption, a biography written as paragraphs, and CV sections (awards, solo, group).",
+            "cn": "关于是艺术家页（/about）。每条记录是一个人：肖像、说明、分段简介、以及简历分区（奖项、个展、群展）。"
+          }
+        },
+        {
+          "type": "steps",
+          "items": [
+            {
+              "en": "About → New (top right), or click an entry's name to edit it.",
+              "cn": "关于 → 右上角新建，或点条目名字编辑。"
+            },
+            {
+              "en": "Biography: type one paragraph per line; each line becomes a paragraph on the public page.",
+              "cn": "简介：一行一段，公开页就是一段一段显示。"
+            },
+            {
+              "en": "Portrait: upload a WEBP (800KB or less) or paste an image URL.",
+              "cn": "肖像：上传 WEBP（不超过 800KB）或粘贴图片地址。"
+            },
+            {
+              "en": "PDF: attach a portfolio PDF; the portfolio button on the public About page only appears when a PDF exists.",
+              "cn": "PDF：附一份作品集 PDF；公开「关于」页的作品集按钮只在有 PDF 时出现。"
+            },
+            {
+              "en": "Language: a new entry follows the interface language; switch EN / 中文 top-right to edit the other side.",
+              "cn": "语言：新建跟随界面语言；右上切 EN / 中文 编辑另一边。"
+            }
+          ]
+        },
+        {
+          "type": "note",
+          "tone": "info",
+          "text": {
+            "en": "A gallery can have several entries (one per artist); an artist site usually has one.",
+            "cn": "画廊可以有多条（每位艺术家一条）；艺术家站通常只有一条。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "editing",
+      "group": "content",
+      "icon": "edit",
+      "title": {
+        "en": "Creating & editing",
+        "cn": "新建与编辑"
+      },
+      "summary": {
+        "en": "Numbered sections, tabs, arrays, relations, save.",
+        "cn": "编号分区、标签、段落、关联、保存。"
+      },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": {
+            "en": "Every form is a numbered stack: the media / cover section first, then the record section whose fields are grouped into tabs. The language switch and the Form settings link sit above the tabs; submit at the bottom.",
+            "cn": "表单是一个编号堆叠：先是图片 / 封面区，再是记录区（字段按标签分组）。语言切换和「表单设置」链接在标签上方，底部提交。"
+          }
+        },
+        {
+          "type": "image",
+          "src": "/guide/manager-form-topright.png",
+          "alt": {
+            "en": "New Artwork form: title, fields-filled counter, language, and the cover upload section.",
+            "cn": "新建作品表单：标题、已填字段计数、语言，以及封面上传区。"
+          },
+          "caption": {
+            "en": "New Artwork form: title, fields-filled counter, language, and the cover upload section.",
+            "cn": "新建作品表单：标题、已填字段计数、语言，以及封面上传区。"
+          },
+          "maxWidth": 360
+        },
+        {
+          "type": "steps",
+          "items": [
+            {
+              "en": "New at the top right opens an empty form. Clicking an existing record's title opens it for editing.",
+              "cn": "右上“新建”开一张空表单；点已有记录的标题就是编辑。"
+            },
+            {
+              "en": "The language dropdown is at the top. A new record follows the interface language; you can change it.",
+              "cn": "语言下拉在表单顶部。新建时默认跟界面语言，可以改。"
+            },
+            {
+              "en": "Long forms: the record section is grouped into tabs — switch tabs to jump between field groups; the page still scrolls.",
+              "cn": "长表单：记录区按标签分组，切换标签快速跳转；整页仍可滚动。"
+            },
+            {
+              "en": "Paragraph fields: Add appends a row, the end of the row removes it. Relation fields: open the dropdown, search or click a row to select, click again to deselect; selected values become removable chips.",
+              "cn": "段落字段：点“添加”加一行，行尾删除。关联字段：点开下拉，搜索或直接点选项，再点一次取消；选中的会变成可移除的标签。"
+            },
+            {
+              "en": "The Ordering tab is read-only. Edit ordering takes you to the order page.",
+              "cn": "排序标签只读，点“编辑排序”去排序页。"
+            },
+            {
+              "en": "Submit at the bottom. Missing required fields turn red; fix them and submit again.",
+              "cn": "点底部提交。必填项没填会标红，补完再提交。"
+            }
+          ]
+        },
+        {
+          "type": "note",
+          "tone": "info",
+          "text": {
+            "en": "How a record's images are found — the TITLE is the key. On the public page, an Artwork / Exhibition / Event / Fair shows every Image whose tag_en or tag_cn equals that record's title (matched by name, case- and space-insensitive). So: create the record first, then in the Image form choose its title as the Tag — a dropdown, select, never type. Keep every title unique; two records with the same title show the same images. The cover is the record's own cover image; the gallery is the title-matched images in page order.",
+            "cn": "记录的前端图片是怎么找到的——「标题」就是钥匙。公开页上，作品 / 展览 / 活动 / 艺博会 会显示所有 tag_en 或 tag_cn 等于该记录标题的图片（按名称匹配，忽略大小写和多余空格）。所以：先建记录，再到图片表单把它的标题选为标签——是下拉选择，永远不要手打。每个标题保持唯一；两条记录标题相同，就会显示同一组图片。封面是记录自己选的封面图；相册是按页面顺序排列的、标题匹配到的图片。"
+          }
+        },
+        {
+          "type": "note",
+          "tone": "info",
+          "text": {
+            "en": "Editing an old record keeps its stored language.",
+            "cn": "编辑旧记录时，语言保持记录原来的值。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "images",
+      "group": "content",
+      "icon": "image",
+      "title": {
+        "en": "Images",
+        "cn": "图片"
+      },
+      "summary": {
+        "en": "Where images live, and how they attach to a record by title.",
+        "cn": "图片存在哪，以及怎么按标题挂到记录上。"
+      },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": {
+            "en": "Where images live: the Image library — NOT inside the record. A record (artwork / exhibition / event / fair) shows two things: its COVER (the one image you pick in the form) and its GALLERY (every Image whose tag_en or tag_cn equals the record's TITLE). The link is the title — nothing else. WEBP only, 800KB max.",
+            "cn": "图片存在哪：图库，不在记录里。一条记录（作品/展览/活动/艺博会）显示两样东西：封面（你在表单里选的那一张图）和相册（图库里所有 tag_en 或 tag_cn 等于该记录「标题」的图片）。关联规则只有一条：标题就是钥匙。只收 WEBP，单张不超过 800KB。"
+          }
+        },
+        {
+          "type": "steps",
+          "items": [
+            {
+              "en": "Create the record first (artwork / exhibition / event / fair) and save it. Its TITLE is the key.",
+              "cn": "先建好这条记录（作品/展览/活动/艺博会）并保存。它的「标题」就是钥匙。"
+            },
+            {
+              "en": "Image library → New → upload a WEBP → Tag Source: pick the kind (Artwork / Event / …) → Tag: SELECT that record's title (select, never type).",
+              "cn": "图库 → 新建 → 上传 WEBP → 「标签来源」选类型（作品/活动/…）→ 「标签」下拉选那条记录的标题（选、不要手打）。"
+            },
+            {
+              "en": "Save. The image now appears in that record's gallery on the public page (matched by tag = title).",
+              "cn": "保存。这张图就会出现在那条记录的公开页相册里（按 标签 = 标题 匹配）。"
+            },
+            {
+              "en": "Many at once: Image library → Batch upload → choose the target title → drop all files.",
+              "cn": "一次挂多张：图库 → 批量上传 → 选目标标题 → 拖入所有文件。"
+            }
+          ]
+        },
+        {
+          "type": "note",
+          "tone": "warning",
+          "text": {
+            "en": "Renaming a record detaches its images: the old tags no longer equal the new title, so the gallery empties. Rename the image tags too, or keep titles stable and unique.",
+            "cn": "改记录标题会让图片掉：旧标签不再等于新标题，相册会变空。要么同步改图片标签，要么保持标题稳定且唯一。"
+          }
+        },
+        {
+          "type": "image",
+          "src": "/guide/manager-image-buttons.png",
+          "alt": {
+            "en": "The Image library: every image is created here, then matched to a record by tag = title.",
+            "cn": "图库：所有图片都在这里创建，再按「标签 = 标题」匹配到对应记录。"
+          },
+          "caption": {
+            "en": "The Image library: every image is created here, then matched to a record by tag = title.",
+            "cn": "图库：所有图片都在这里创建，再按「标签 = 标题」匹配到对应记录。"
+          },
+          "maxWidth": 580
+        },
+        {
+          "type": "list",
+          "items": [
+            {
+              "en": "Image form → Tag Source (Artwork / Event / …) → Tag is a dropdown of existing titles. Pick one; you cannot type a wrong one.",
+              "cn": "图片表单 → 标签来源（作品/活动/…）→ 标签是已有标题的下拉列表，只选不打，选不错。"
+            },
+            {
+              "en": "Create the artwork (or exhibition / event / fair) first, then tag its images with that exact title.",
+              "cn": "先建好作品（或展览/活动/艺博会），再把它的图片用这个标题打标签。"
+            },
+            {
+              "en": "Cover is the record's cover image; the gallery shows every image tagged with that title, in page order.",
+              "cn": "封面是该记录自己选的封面图；相册展示所有「标签=该标题」的图片，按页面顺序排。"
+            },
+            {
+              "en": "Batch upload tags every file to the one title you choose — many images, one record.",
+              "cn": "批量上传会把所有文件都挂到你选的那一个标题上——多张图、一条记录。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ordering",
+      "group": "content",
+      "icon": "sort",
+      "title": {
+        "en": "Ordering",
+        "cn": "排序"
+      },
+      "summary": {
+        "en": "Drag, hide, save.",
+        "cn": "拖动、隐藏、保存。"
+      },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": {
+            "en": "All order pages work the same way: pick a tab, drag, click the eye to hide, save. Dragging alone saves nothing.",
+            "cn": "排序页都是同一套操作：选标签、拖动、点眼睛隐藏、保存。只拖不保存等于没改。"
+          }
+        },
+        {
+          "type": "image",
+          "src": "/guide/manager-order-controls.png",
+          "alt": {
+            "en": "Order page: choose Artist / Exhibition / Art Fair, then Reset or Save order.",
+            "cn": "排序页：选 艺术家 / 展览 / 艺博会，再 重置 或 保存排序。"
+          },
+          "caption": {
+            "en": "Order page: choose Artist / Exhibition / Art Fair, then Reset or Save order.",
+            "cn": "排序页：选 艺术家 / 展览 / 艺博会，再 重置 或 保存排序。"
+          },
+          "maxWidth": 760
+        },
+        {
+          "type": "kv",
+          "rows": [
+            {
+              "k": {
+                "en": "Artwork order",
+                "cn": "作品排序"
+              },
+              "v": {
+                "en": "Artwork → Order page. Artist / Exhibition / Art Fair tabs are independent. Exhibition tab orders the Works block on a show page; Artist tab orders same-series related works on a work page. Art Fair is unused here.",
+                "cn": "作品 → 排序页。艺术家/展览/艺博会三个标签独立。展览页控制展览详情作品区；艺术家页控制作品详情同系列相关作品；艺博会本站没用。"
+              }
+            },
+            {
+              "k": {
+                "en": "Image order",
+                "cn": "图片排序"
+              },
+              "v": {
+                "en": "Image → open an image and use its Order section, or open Order Images directly. Rolling / detail rolling / exhibition / art fair are independent tabs; rolling + art fair only store numbers.",
+                "cn": "图库 → 打开一张图用它的排序区，或直接打开「图片排序」。轮播 / 详情轮播 / 展览页 / 艺博会是独立标签；轮播和艺博会只存编号。"
+              }
+            },
+            {
+              "k": {
+                "en": "Exhibition list",
+                "cn": "展览列表"
+              },
+              "v": {
+                "en": "Exhibition → Reorder only stores numbers; the list sorts by date. Ignore it.",
+                "cn": "展览 → 排序只存编号，前台按日期排，可以不管。"
+              }
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "src": "/guide/manager-order-card.png",
+          "alt": {
+            "en": "Each card: drag handle top-left, eye top-right to hide it on that page.",
+            "cn": "每张卡片：左上拖动手柄，右上眼睛可在该页隐藏它。"
+          },
+          "caption": {
+            "en": "Each card: drag handle top-left, eye top-right to hide it on that page.",
+            "cn": "每张卡片：左上拖动手柄，右上眼睛可在该页隐藏它。"
+          },
+          "maxWidth": 340
+        },
+        {
+          "type": "note",
+          "tone": "info",
+          "text": {
+            "en": "Hiding only affects the current tab. Unnumbered items sort after numbered ones.",
+            "cn": "眼睛只影响当前标签；没编号的排在已编号的后面。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "relations-marks",
+      "group": "content",
+      "icon": "tag",
+      "title": {
+        "en": "Relations & marks",
+        "cn": "关联与标记"
+      },
+      "summary": {
+        "en": "Multi-select links and the chips on cards.",
+        "cn": "多选关联和卡片上的标签。"
+      },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": {
+            "en": "Relation fields are multi-selects: open the dropdown, search or click a row to select, click again to drop it. Options come from existing records and are filtered by language.",
+            "cn": "关联字段是多选：点开下拉，搜索或点一行选中，再点一次取消；选中的标签点 × 移除。选项来自已有记录，并按语言过滤。"
+          }
+        },
+        {
+          "type": "list",
+          "items": [
+            {
+              "en": "Artwork → Related exhibitions puts the work in that exhibition's Works block.",
+              "cn": "作品 → 关联画廊/展览：让作品出现在那个展览页的作品区。"
+            },
+            {
+              "en": "Exhibition → Related works / Related artists uses the same picker.",
+              "cn": "展览 → 相关作品 / 相关艺术家：同一套多选。"
+            },
+            {
+              "en": "Removing a chip unlinks only. Nothing is deleted.",
+              "cn": "移除只解除关联，不删记录。"
+            },
+            {
+              "en": "The dropdown lists existing records; create a new target first.",
+              "cn": "下拉只列已有记录；需要新目标就先建记录。"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "en": "The chips on a card are marks. Red means hidden (⌀), green means a behaviour (★). The eye and mouse buttons on the order pages write them.",
+            "cn": "卡片上的小标签是标记。红色隐藏（⌀），绿色功能（★）。排序页的眼睛或鼠标按钮会写入标记。"
+          }
+        },
+        {
+          "type": "table",
+          "head": [
+            {
+              "en": "Mark",
+              "cn": "标记"
+            },
+            {
+              "en": "Where to set it",
+              "cn": "在哪设置"
+            }
+          ],
+          "rows": [
+            [
+              {
+                "en": "Hidden on artist page",
+                "cn": "在艺术家页隐藏"
+              },
+              {
+                "en": "Artwork order → Artist tab → eye (no artist page here).",
+                "cn": "作品排序 → 艺术家页 → 眼睛（本站无艺术家页）。"
+              }
+            ],
+            [
+              {
+                "en": "Hidden on exhibition page",
+                "cn": "在展览页隐藏"
+              },
+              {
+                "en": "Artwork order → Exhibition tab → eye; images: Image order → Exhibition tab.",
+                "cn": "作品排序 → 展览页 → 眼睛；图片在图片排序 → 展览页。"
+              }
+            ],
+            [
+              {
+                "en": "Hidden on art fair page",
+                "cn": "在艺博会页隐藏"
+              },
+              {
+                "en": "Artwork order → Art Fair tab (no such page here).",
+                "cn": "作品排序 → 艺博会页（本站无前台页）。"
+              }
+            ],
+            [
+              {
+                "en": "Rolling image hides",
+                "cn": "轮播图隐藏"
+              },
+              {
+                "en": "Image order → Rolling or detail rolling → eye (unused).",
+                "cn": "图片排序 → 轮播或详情轮播 → 眼睛（未使用）。"
+              }
+            ],
+            [
+              {
+                "en": "Artist name hover image",
+                "cn": "艺术家名称悬停图"
+              },
+              {
+                "en": "Image toolbar → Hover Image → mouse button (unused).",
+                "cn": "图库工具栏 → 悬停图 → 鼠标按钮（未使用）。"
+              }
+            ]
+          ]
+        },
+        {
+          "type": "note",
+          "tone": "info",
+          "text": {
+            "en": "No chips means nothing is hidden. A mark only affects its own page.",
+            "cn": "没标签就是没隐藏。标记只作用于它对应的页面。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "batch-meta",
+      "group": "content",
+      "icon": "table",
+      "title": {
+        "en": "Bulk edits, export, site settings",
+        "cn": "批量、导出、站点信息"
+      },
+      "summary": {
+        "en": "Table editing, CSV, footer and menus.",
+        "cn": "表格编辑、CSV、页脚与菜单。"
+      },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": {
+            "en": "Two ways to edit many rows: Batch edit is the quick inline table (filter first, then edit cells). Excel edit is the full spreadsheet for the whole collection, with auto-save.",
+            "cn": "批量改多行有两种：批量编辑是快速内联表格（先筛选再改单元格）；Excel 编辑是整张集合的完整电子表格，带自动保存。"
+          }
+        },
+        {
+          "type": "steps",
+          "items": [
+            {
+              "en": "Filter the list first, then click Batch edit.",
+              "cn": "先筛选，再点批量编辑。"
+            },
+            {
+              "en": "Click a group to open it, then double-click a cell to edit. Enter commits that cell; nothing is written until Save all changes.",
+              "cn": "先点分组展开，再双击单元格才能改；回车提交这一格，只有点“保存全部改动”才真正写入。"
+            },
+            {
+              "en": "Save once. No undo, so export a CSV first.",
+              "cn": "保存一次。没有撤销，先导出 CSV。"
+            },
+            {
+              "en": "Export CSV exports the filtered set.",
+              "cn": "导出的是当前筛选结果。"
+            }
+          ]
+        },
+        {
+          "type": "steps",
+          "items": [
+            {
+              "en": "Artwork also has a spreadsheet view: Artwork → Excel edit (desktop only — the button hides on narrow screens).",
+              "cn": "作品还有一个表格视图：作品 → Excel 编辑（仅桌面端，窄屏隐藏入口）。"
+            },
+            {
+              "en": "Sort by year, title, type or series; double-click any cell to edit. Changes stay in a local draft until saved.",
+              "cn": "按年份、标题、类型或系列排序；双击任意单元格编辑，改动先存本地草稿。"
+            },
+            {
+              "en": "Pick an auto-save interval (2 / 5 / 10 minutes) in the header, or press Save to commit now.",
+              "cn": "在顶部选自动保存间隔（2/5/10 分钟），或点“保存”立即提交。"
+            },
+            {
+              "en": "The grid follows the interface language: CN mode shows CN rows and CN column labels.",
+              "cn": "表格跟随界面语言：中文模式显示中文行和中文表头。"
+            }
+          ]
+        },
+        {
+          "type": "steps",
+          "items": [
+            {
+              "en": "Menu → Settings → Site Meta, or open /manager/meta.",
+              "cn": "菜单 → 设置 → 站点信息，或开 /manager/meta。"
+            },
+            {
+              "en": "Footer, menus, SEO and type options all live here.",
+              "cn": "页脚、菜单、SEO、类型选项都在这里。"
+            },
+            {
+              "en": "Menus are edited per interface language; switch language top-right for the other set.",
+              "cn": "菜单按界面语言分开；右上角切语言改另一套。"
+            },
+            {
+              "en": "Save, then reload the public site.",
+              "cn": "保存后回前台刷新。"
+            },
+            {
+              "en": "Top of Site Meta: “Under construction” replaces the public site with the construction screen. The manager stays reachable, so you can keep working.",
+              "cn": "站点信息最上方：“网站施工中”会把公开页面换成施工页；后台仍可进入，不影响继续编辑。"
+            }
+          ]
+        },
+        {
+          "type": "note",
+          "tone": "info",
+          "text": {
+            "en": "The Meta record beats the JSON defaults, and menu changes hit both the public and manager navigation.",
+            "cn": "Meta 记录优先于代码里的 JSON；菜单改动同时影响前台和后台。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "form-settings",
+      "group": "settings",
+      "icon": "ruler",
+      "title": {
+        "en": "Form settings",
+        "cn": "表单设置"
+      },
+      "summary": {
+        "en": "Show, hide or require any field — per form.",
+        "cn": "逐表单控制显示、隐藏、必填。"
+      },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": {
+            "en": "Open it from inside any form: the Form settings link sits above the tabs, next to the field count. It opens a drawer with three tabs — Type options, Show & required, Hide. A per-form overview of the same rules is at /manager/form-settings.",
+            "cn": "从任意表单里打开：表单设置链接在标签上方、字段计数旁边，点开是抽屉，含三个标签——类型选项、显示与必填、隐藏。同样的规则在 /manager/form-settings 有整表总览。"
+          }
+        },
+        {
+          "type": "image",
+          "src": "/guide/manager-form-settings-2.png",
+          "alt": {
+            "en": "Form settings drawer: Type options / Show & required / Hide.",
+            "cn": "表单设置抽屉：类型选项 / 显示与必填 / 隐藏。"
+          },
+          "caption": {
+            "en": "Form settings drawer: Type options / Show & required / Hide.",
+            "cn": "表单设置抽屉：类型选项 / 显示与必填 / 隐藏。"
+          },
+          "maxWidth": 430
+        },
+        {
+          "type": "kv",
+          "rows": [
+            {
+              "k": {
+                "en": "Type options",
+                "cn": "类型选项"
+              },
+              "v": {
+                "en": "Maintain this form's dropdown values (e.g. Type, material) so you pick instead of retyping.",
+                "cn": "维护这张表单的下拉候选值（如类型、材料），以后直接选，不用重复手打。"
+              }
+            },
+            {
+              "k": {
+                "en": "Show & required",
+                "cn": "显示与必填"
+              },
+              "v": {
+                "en": "Per field: show it, and mark whether it must be filled before save.",
+                "cn": "逐字段：是否显示、是否必填（保存时校验）。"
+              }
+            },
+            {
+              "k": {
+                "en": "Hide",
+                "cn": "隐藏"
+              },
+              "v": {
+                "en": "Hide fields you never fill to keep it short. Hidden values are kept; required fields stay visible.",
+                "cn": "隐藏不填的字段让表单更短；隐藏不删已存内容，必填字段保持显示。"
+              }
+            },
+            {
+              "k": {
+                "en": "Save / All forms",
+                "cn": "保存 / 全部表单"
+              },
+              "v": {
+                "en": "Each form saves on its own; 'All forms' opens the /manager/form-settings overview.",
+                "cn": "每张表单单独保存；「全部表单」打开 /manager/form-settings 总览。"
+              }
+            }
+          ]
+        },
+        {
+          "type": "note",
+          "tone": "info",
+          "text": {
+            "en": "New fields appear in the list automatically.",
+            "cn": "新增字段会自动出现在列表里。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "typography",
+      "group": "settings",
+      "icon": "ruler",
+      "title": {
+        "en": "Typography",
+        "cn": "字体设置"
+      },
+      "summary": {
+        "en": "One typeface per language, one size per part.",
+        "cn": "每种语言一个字体，每个部位一个字号。"
+      },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": {
+            "en": "Menu → Settings → Typography (or /manager/typography). A Site / Manager switch at the top sets type for the public site and the manager separately. Pick the typeface for Chinese and English, then the size and line-height of each named part; every row says where it appears and shows a live sample. Under Custom fonts, paste a .ttf/.otf/.woff2 URL to add a family.",
+            "cn": "菜单 → 设置 → 字体设置（或 /manager/typography）。顶部有 Site / Manager 切换，分别设置公开站点和管理器的字体。为中文、英文各选字体，再逐项设字号和行高；每一行都写明出现位置并实时预览。在「自定义字体」里粘贴 .ttf/.otf/.woff2 的 URL 即可新增字体。"
+          }
+        },
+        {
+          "type": "steps",
+          "items": [
+            {
+              "en": "Pick the scope first: Site (public pages) or Manager (this admin).",
+              "cn": "先选作用域：Site（公开页）或 Manager（后台）。"
+            },
+            {
+              "en": "Pick the family for each language — it applies to the whole scope at once.",
+              "cn": "为每种语言选字体——对整个作用域一次性生效。"
+            },
+            {
+              "en": "Set each part's size and line-height; the sample above updates live.",
+              "cn": "逐项设字号和行高，上方样例实时更新。"
+            },
+            {
+              "en": "Add a custom font by URL (a file in /public/fonts or any hosted one), then pick it from the list.",
+              "cn": "按 URL 添加自定义字体（/public/fonts 里的文件或任意托管字体），再从列表里选。"
+            },
+            {
+              "en": "Reset restores the shipped values; Save writes them to the site.",
+              "cn": "重置恢复出厂值；保存写入站点。"
+            }
+          ]
+        },
+        {
+          "type": "note",
+          "tone": "info",
+          "text": {
+            "en": "Only parts that are actually wired are listed. A future part gets added the same way: one role, one row, one component reading it.",
+            "cn": "面板只列真正接线的部位。以后要加新部位，走同一套：加一个角色、加一行、让对应组件读取它。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "site-status",
+      "group": "settings",
+      "icon": "info",
+      "title": {
+        "en": "Site status",
+        "cn": "站点状态"
+      },
+      "summary": {
+        "en": "Take the public site offline without a deploy.",
+        "cn": "不重新部署也能把公开站点切到施工页。"
+      },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": {
+            "en": "Site Meta has one switch at the top: Under construction. On = every public page becomes the black-and-white construction screen with the artist name, progress bar, and a portfolio button only when an About record actually has a PDF. Off = normal site. The manager is always reachable.",
+            "cn": "站点信息顶部有一个开关：网站施工中。打开 = 所有公开页面变成黑白施工页（姓名、进度条，只有 About 记录真的存了 PDF 才出现作品集按钮）；关闭 = 正常站点。后台永远进得去。"
+          }
+        },
+        {
+          "type": "steps",
+          "items": [
+            {
+              "en": "Site Meta → tick or untick → Save. Takes effect on the next page load, no redeploy.",
+              "cn": "站点信息 → 勾选/取消 → 保存。刷新即生效，无需重新部署。"
+            },
+            {
+              "en": "The construction screen follows the site theme: white paper with black ink in day mode, black with white in night mode. The switch sits in its footer.",
+              "cn": "施工页跟随站点主题：日间白纸黑字，夜间黑纸白字；日夜开关就在它的页脚。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "problems",
+      "group": "help",
+      "icon": "help",
+      "title": {
+        "en": "Troubleshooting",
+        "cn": "排错"
+      },
+      "summary": {
+        "en": "Check the obvious first.",
+        "cn": "先看这几条。"
+      },
+      "blocks": [
+        {
+          "type": "table",
+          "head": [
+            {
+              "en": "Symptom",
+              "cn": "现象"
+            },
+            {
+              "en": "Cause",
+              "cn": "原因"
+            },
+            {
+              "en": "Fix",
+              "cn": "怎么办"
+            }
+          ],
+          "rows": [
+            [
+              {
+                "en": "Page keeps loading",
+                "cn": "页面一直加载"
+              },
+              {
+                "en": "Data hasn't come back",
+                "cn": "数据没回来"
+              },
+              {
+                "en": "Wait, then refresh.",
+                "cn": "等一下再刷新。"
+              }
+            ],
+            [
+              {
+                "en": "Not visible on the site",
+                "cn": "前台不显示"
+              },
+              {
+                "en": "Wrong language, or hidden by a mark",
+                "cn": "语言不对，或被标记隐藏"
+              },
+              {
+                "en": "Check the language and the chips.",
+                "cn": "看语言和卡片标签。"
+              }
+            ],
+            [
+              {
+                "en": "Order didn't apply",
+                "cn": "排序没生效"
+              },
+              {
+                "en": "Save wasn't pressed",
+                "cn": "没点保存排序"
+              },
+              {
+                "en": "Save, then reload.",
+                "cn": "保存后再看。"
+              }
+            ],
+            [
+              {
+                "en": "Option missing in a dropdown",
+                "cn": "下拉没有选项"
+              },
+              {
+                "en": "The dropdown lists existing records",
+                "cn": "下拉只列已有记录"
+              },
+              {
+                "en": "Create it first.",
+                "cn": "先建再关联。"
+              }
+            ],
+            [
+              {
+                "en": "Upload says wrong format",
+                "cn": "上传提示格式不符"
+              },
+              {
+                "en": "The file is not WEBP",
+                "cn": "文件不是 WEBP"
+              },
+              {
+                "en": "Convert it to .webp (quality ~80) and upload again.",
+                "cn": "先转成 .webp（质量约 80）再传。"
+              }
+            ],
+            [
+              {
+                "en": "Upload says file too large",
+                "cn": "上传提示文件过大"
+              },
+              {
+                "en": "The file is over 800KB",
+                "cn": "文件超过 800KB"
+              },
+              {
+                "en": "Compress or resize to 800KB or less.",
+                "cn": "压缩或缩小到 800KB 以内。"
+              }
+            ],
+            [
+              {
+                "en": "Sync button is grey",
+                "cn": "同步按钮是灰的"
+              },
+              {
+                "en": "All covers are in",
+                "cn": "封面全部已入库"
+              },
+              {
+                "en": "Skip it.",
+                "cn": "可以跳过。"
+              }
+            ],
+            [
+              {
+                "en": "Edits don't show",
+                "cn": "改完前台没变"
+              },
+              {
+                "en": "Browser cache",
+                "cn": "浏览器缓存"
+              },
+              {
+                "en": "Hard refresh.",
+                "cn": "硬刷新。"
+              }
+            ],
+            [
+              {
+                "en": "A field disappeared",
+                "cn": "字段不见了"
+              },
+              {
+                "en": "Hidden in Form settings",
+                "cn": "被表单设置藏了"
+              },
+              {
+                "en": "Turn it back on under Show & required or Hide.",
+                "cn": "去“显示与必填”或“隐藏”里打开。"
+              }
+            ],
+            [
+              {
+                "en": "Form won't submit",
+                "cn": "提交不了"
+              },
+              {
+                "en": "Required field is empty",
+                "cn": "必填项没填"
+              },
+              {
+                "en": "Look for the red field.",
+                "cn": "看标红的字段。"
+              }
+            ]
+          ]
+        },
+        {
+          "type": "note",
+          "tone": "info",
+          "text": {
+            "en": "Still stuck? Send the page and the steps to the developer.",
+            "cn": "还不行就把页面和操作步骤发给开发。"
+          }
+        }
+      ]
+    }
+  ]
+}

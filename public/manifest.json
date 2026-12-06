@@ -1,0 +1,48 @@
+{
+  "name": "Li Ming — Artist Archive",
+  "short_name": "Li Ming",
+  "description": "Works, exhibitions and CV of Li Ming. Installable archive for offline reading.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#ffffff",
+  "theme_color": "#000000",
+  "lang": "en",
+  "icons": [
+    {
+      "src": "/icon-72x72.png",
+      "sizes": "72x72",
+      "type": "image/png"
+    },
+    {
+      "src": "/icon-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/icon-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/icon-maskable-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Artworks",
+      "url": "/artworks"
+    },
+    {
+      "name": "Exhibitions",
+      "url": "/exhibitions"
+    }
+  ]
+}
+

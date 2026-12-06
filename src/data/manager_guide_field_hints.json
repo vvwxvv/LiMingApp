@@ -1,0 +1,128 @@
+{
+  "fields": {
+    "cover_img_url": {
+      "en": "Cover image: upload a WEBP (800KB or less) or paste an image URL.",
+      "cn": "封面图：上传 WEBP（不超过 800KB）或粘贴图片地址。"
+    },
+    "img_url": {
+      "en": "Image: upload a WEBP (800KB or less) or paste a URL.",
+      "cn": "图片：上传 WEBP（不超过 800KB）或粘贴地址。"
+    },
+    "portrait_image_url": {
+      "en": "Portrait: upload a WEBP (800KB or less) or paste a URL.",
+      "cn": "肖像：上传 WEBP（不超过 800KB）或粘贴地址。"
+    },
+    "pdf_url": {
+      "en": "Portfolio PDF link; the portfolio button on the public page shows only when this is set.",
+      "cn": "作品集 PDF 链接；公开页的作品集按钮只在填了这个时出现。"
+    },
+    "title": {
+      "en": "The work's title.",
+      "cn": "作品标题。"
+    },
+    "artist": {
+      "en": "The artist's name.",
+      "cn": "艺术家姓名。"
+    },
+    "type": {
+      "en": "Type / category (pick from the dropdown; maintain values in Form settings).",
+      "cn": "类型/类别（从下拉选；在表单设置里维护候选值）。"
+    },
+    "medium": {
+      "en": "Material / medium.",
+      "cn": "材质/媒介。"
+    },
+    "year": {
+      "en": "Year.",
+      "cn": "年份。"
+    },
+    "size": {
+      "en": "Dimensions.",
+      "cn": "尺寸。"
+    },
+    "series": {
+      "en": "Series the work belongs to.",
+      "cn": "所属系列。"
+    },
+    "caption": {
+      "en": "A short caption shown under the work.",
+      "cn": "作品下方的简短说明。"
+    },
+    "caption_en": {
+      "en": "English caption.",
+      "cn": "英文说明。"
+    },
+    "caption_cn": {
+      "en": "Chinese caption.",
+      "cn": "中文说明。"
+    },
+    "introduction": {
+      "en": "One paragraph per line; each line is a paragraph on the site.",
+      "cn": "一行一段；每行在站点上是一段。"
+    },
+    "introductions": {
+      "en": "One paragraph per line; each line is a paragraph on the site.",
+      "cn": "一行一段；每行在站点上是一段。"
+    },
+    "related_exhibition": {
+      "en": "Which exhibitions this work appears in (multi-select).",
+      "cn": "这件作品出现在哪些展览（多选）。"
+    },
+    "video_url": {
+      "en": "Video link.",
+      "cn": "视频链接。"
+    },
+    "web_url": {
+      "en": "Website / external link.",
+      "cn": "网站/外部链接。"
+    },
+    "work_value": {
+      "en": "Value / price.",
+      "cn": "价值/价格。"
+    },
+    "sold": {
+      "en": "Whether the work is sold.",
+      "cn": "是否已售。"
+    },
+    "language": {
+      "en": "Record language (EN or CN); a tagged record shows only in its own language.",
+      "cn": "记录语言（EN/CN）；带语言标签的记录只在其语言下显示。"
+    },
+    "tag": {
+      "en": "Tag used for matching/filtering.",
+      "cn": "用于匹配/筛选的标签。"
+    },
+    "tag_en": {
+      "en": "Tag (English).",
+      "cn": "标签（英文）。"
+    },
+    "tag_cn": {
+      "en": "Tag (Chinese).",
+      "cn": "标签（中文）。"
+    },
+    "tag_source": {
+      "en": "Which record this image belongs to.",
+      "cn": "这张图属于哪条记录。"
+    },
+    "mark": {
+      "en": "Mark / flag (e.g. hidden on a page).",
+      "cn": "标记（例如在某页隐藏）。"
+    },
+    "order": {
+      "en": "Display order.",
+      "cn": "显示顺序。"
+    },
+    "duration": {
+      "en": "Duration (for time-based works).",
+      "cn": "时长（时间类作品）。"
+    },
+    "credits": {
+      "en": "Credits / acknowledgements.",
+      "cn": "致谢/署名。"
+    },
+    "special_thanks": {
+      "en": "Special thanks.",
+      "cn": "特别鸣谢。"
+    }
+  }
+}

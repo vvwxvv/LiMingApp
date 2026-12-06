@@ -1,0 +1,491 @@
+{
+  "tooltips": {
+    "new": {
+      "en": "Create a new record",
+      "cn": "新建一条记录"
+    },
+    "excel-edit": {
+      "en": "Full spreadsheet with auto-save — best for many edits at once",
+      "cn": "完整电子表格、自动保存——适合一次性大量修改"
+    },
+    "batch-edit": {
+      "en": "Edit many rows in one table (filter first)",
+      "cn": "在一张表里批量改多行（先筛选）"
+    },
+    "export-csv": {
+      "en": "Download the current list as a CSV file",
+      "cn": "把当前列表导出为 CSV 文件"
+    },
+    "reorder": {
+      "en": "Drag to change order, then save",
+      "cn": "拖动改顺序，再保存"
+    },
+    "order-page": {
+      "en": "Set the display order for a page",
+      "cn": "设置某个页面的显示顺序"
+    },
+    "search": {
+      "en": "Search this collection",
+      "cn": "搜索当前集合"
+    },
+    "filter": {
+      "en": "Filter the list by this field",
+      "cn": "按此字段筛选列表"
+    },
+    "group": {
+      "en": "Group the list by this field",
+      "cn": "按此字段分组"
+    },
+    "sort": {
+      "en": "Sort the list",
+      "cn": "排序列表"
+    },
+    "cover": {
+      "en": "Show all / with cover / without cover",
+      "cn": "显示全部 / 有封面 / 无封面"
+    },
+    "guide": {
+      "en": "Open the guide for this page",
+      "cn": "打开本页指南"
+    },
+    "language": {
+      "en": "Switch interface language",
+      "cn": "切换界面语言"
+    },
+    "missing-covers": {
+      "en": "These works just have no cover image yet — not an error. Click to list them.",
+      "cn": "这些作品只是还没设置封面，不是错误。点击只看这些。"
+    }
+  },
+  "labels": {
+    "menu": {
+      "en": "Open or close the navigation menu",
+      "cn": "打开或收起导航菜单",
+      "match": [
+        "菜单"
+      ]
+    },
+    "close menu": {
+      "en": "Close the navigation menu",
+      "cn": "收起导航菜单",
+      "match": [
+        "关闭菜单"
+      ]
+    },
+    "show missing covers": {
+      "en": "List only the works without a cover image — not an error",
+      "cn": "只列出还没有封面的作品——不是错误",
+      "match": [
+        "显示缺失封面"
+      ]
+    },
+    "show incomplete": {
+      "en": "List only the records with missing fields",
+      "cn": "只列出没填完整的记录",
+      "match": [
+        "显示未完成"
+      ]
+    },
+    "new": {
+      "en": "Create a new record",
+      "cn": "新建一条记录",
+      "match": [
+        "新建",
+        "新增"
+      ]
+    },
+    "add": {
+      "en": "Add a new item",
+      "cn": "新增一项",
+      "match": [
+        "添加",
+        "新增一项"
+      ]
+    },
+    "excel edit": {
+      "en": "Open the spreadsheet editor — best for many edits at once",
+      "cn": "打开表格编辑器——适合一次性大量修改"
+    },
+    "batch edit": {
+      "en": "Edit many rows in one table, then save together",
+      "cn": "在一张表里批量修改，然后一起保存"
+    },
+    "export csv": {
+      "en": "Download the current list as a CSV file",
+      "cn": "把当前列表导出为 CSV 文件",
+      "match": [
+        "导出 CSV",
+        "导出"
+      ]
+    },
+    "reorder": {
+      "en": "Drag to change the order, then save",
+      "cn": "拖动调整顺序，然后保存",
+      "match": [
+        "重排",
+        "重新排序",
+        "排序",
+        "调整顺序"
+      ]
+    },
+    "grid": {
+      "en": "Show the records as cards",
+      "cn": "以卡片形式显示",
+      "match": [
+        "网格",
+        "网格视图"
+      ]
+    },
+    "list": {
+      "en": "Show the records as compact rows",
+      "cn": "以紧凑行形式显示",
+      "match": [
+        "列表",
+        "列表视图"
+      ]
+    },
+    "clear": {
+      "en": "Clear every filter and search",
+      "cn": "清除全部筛选与搜索",
+      "match": [
+        "清除",
+        "清除筛选"
+      ]
+    },
+    "expand details": {
+      "en": "Show the records inside this group",
+      "cn": "展开这一组内的记录",
+      "match": [
+        "展开详情"
+      ]
+    },
+    "collapse": {
+      "en": "Collapse this section",
+      "cn": "折叠这一节",
+      "match": [
+        "折叠"
+      ]
+    },
+    "expand": {
+      "en": "Expand this section",
+      "cn": "展开这一节",
+      "match": [
+        "展开"
+      ]
+    },
+    "edit": {
+      "en": "Edit this record",
+      "cn": "编辑这条记录",
+      "match": [
+        "编辑"
+      ]
+    },
+    "delete": {
+      "en": "Delete this record",
+      "cn": "删除这条记录",
+      "match": [
+        "删除"
+      ]
+    },
+    "save": {
+      "en": "Save your changes",
+      "cn": "保存修改",
+      "match": [
+        "保存"
+      ]
+    },
+    "reset form": {
+      "en": "Reset these form settings to the default",
+      "cn": "把表单设置恢复为默认",
+      "match": [
+        "重置表单"
+      ]
+    },
+    "reset": {
+      "en": "Reset to the saved version",
+      "cn": "恢复为已保存的版本",
+      "match": [
+        "重置",
+        "恢复默认"
+      ]
+    },
+    "undo": {
+      "en": "Undo the last change",
+      "cn": "撤销上一步修改",
+      "match": [
+        "撤销"
+      ]
+    },
+    "discard": {
+      "en": "Discard the unsaved changes",
+      "cn": "放弃未保存的修改",
+      "match": [
+        "放弃修改",
+        "放弃"
+      ]
+    },
+    "review & save": {
+      "en": "Check the changes, then save them",
+      "cn": "检查修改内容，然后保存",
+      "match": [
+        "检查并保存"
+      ]
+    },
+    "upload": {
+      "en": "Upload a file from this computer",
+      "cn": "从本机上传文件",
+      "match": [
+        "上传",
+        "上传文件"
+      ]
+    },
+    "image url": {
+      "en": "Use an image link instead of a file",
+      "cn": "改用图片链接代替文件",
+      "match": [
+        "图片链接"
+      ]
+    },
+    "drop file here or click to choose": {
+      "en": "Drop a file here, or click to choose one",
+      "cn": "把文件拖到这里，或点击选择",
+      "match": [
+        "拖放文件到这里 或点击选择"
+      ]
+    },
+    "choose file": {
+      "en": "Choose a file from this computer",
+      "cn": "从本机选择文件",
+      "match": [
+        "选择文件"
+      ]
+    },
+    "remove file": {
+      "en": "Remove this file",
+      "cn": "移除这个文件"
+    },
+    "replace image": {
+      "en": "Replace the current image",
+      "cn": "替换当前图片"
+    },
+    "reload": {
+      "en": "Reload the data from the server",
+      "cn": "从服务器重新加载数据",
+      "match": [
+        "刷新",
+        "重新加载"
+      ]
+    },
+    "switch to dark mode": {
+      "en": "Switch to dark mode",
+      "cn": "切换到深色模式",
+      "match": [
+        "深色模式",
+        "切换到深色模式"
+      ]
+    },
+    "switch to light mode": {
+      "en": "Switch to light mode",
+      "cn": "切换到浅色模式",
+      "match": [
+        "浅色模式"
+      ]
+    },
+    "close": {
+      "en": "Close this panel",
+      "cn": "关闭面板",
+      "match": [
+        "关闭"
+      ]
+    },
+    "back": {
+      "en": "Go back",
+      "cn": "返回上一页"
+    },
+    "next": {
+      "en": "Next page",
+      "cn": "下一页"
+    },
+    "previous": {
+      "en": "Previous page",
+      "cn": "上一页"
+    },
+    "sign out": {
+      "en": "Sign out of the manager",
+      "cn": "退出后台登录",
+      "match": [
+        "退出登录"
+      ]
+    },
+    "website": {
+      "en": "Edit the typography of the public site",
+      "cn": "编辑前台网站的字体"
+    },
+    "manager": {
+      "en": "Edit the typography of the manager",
+      "cn": "编辑后台界面的字体"
+    },
+    "selected solo & duo exhibitions": {
+      "en": "Show or hide this block on the site",
+      "cn": "在网站上显示或隐藏这一块"
+    },
+    "selected group exhibitions": {
+      "en": "Show or hide this block on the site",
+      "cn": "在网站上显示或隐藏这一块"
+    },
+    "writings": {
+      "en": "Show or hide this block on the site",
+      "cn": "在网站上显示或隐藏这一块"
+    },
+    "awards": {
+      "en": "Show or hide this block on the site",
+      "cn": "在网站上显示或隐藏这一块"
+    },
+    "sold": {
+      "en": "Mark this work as sold",
+      "cn": "把作品标记为已售"
+    },
+    "cover image": {
+      "en": "Set the cover image for this record",
+      "cn": "设置这条记录的封面图"
+    },
+    "reset to default order": {
+      "en": "Put the records back in the default order",
+      "cn": "把记录恢复为默认顺序"
+    },
+    "en": {
+      "en": "Switch the interface to English",
+      "cn": "切换到英文界面"
+    },
+    "中文": {
+      "en": "Switch the interface to Chinese",
+      "cn": "切换到中文界面"
+    },
+    "skip to content": {
+      "en": "",
+      "cn": ""
+    },
+    "先显示核心字段": {
+      "en": "Sort the list so core fields come first",
+      "cn": "把核心字段排到前面",
+      "match": [
+        "show core fields first"
+      ]
+    },
+    "about": {
+      "en": "Open the artist profile page",
+      "cn": "打开艺术家简介页面"
+    },
+    "artist contact": {
+      "en": "Open the artist contact details",
+      "cn": "打开艺术家联系方式"
+    },
+    "form settings": {
+      "en": "Choose which fields each form shows",
+      "cn": "设置每个表单显示哪些字段"
+    },
+    "site meta": {
+      "en": "Site title, description and sharing image",
+      "cn": "站点标题、描述与分享图"
+    },
+    "artwork": {
+      "en": "Open the artwork collection",
+      "cn": "打开作品集合"
+    },
+    "exhibition": {
+      "en": "Open the exhibition collection",
+      "cn": "打开展览集合"
+    },
+    "event": {
+      "en": "Open the event collection",
+      "cn": "打开活动集合"
+    },
+    "writing": {
+      "en": "Open the writing collection",
+      "cn": "打开文章集合"
+    },
+    "bibliography": {
+      "en": "Open the bibliography collection",
+      "cn": "打开文献集合"
+    },
+    "series": {
+      "en": "Open the series collection",
+      "cn": "打开系列集合"
+    },
+    "resume": {
+      "en": "Open the CV / resume collection",
+      "cn": "打开履历集合"
+    },
+    "subscribers": {
+      "en": "Open the newsletter subscribers",
+      "cn": "打开订阅者列表"
+    },
+    "typography": {
+      "en": "Type and scale for the site and the manager",
+      "cn": "网站与后台的字体与字号"
+    },
+    "orders": {
+      "en": "Open the order settings",
+      "cn": "打开排序设置"
+    },
+    "image": {
+      "en": "Image media field for this record",
+      "cn": "这条记录的图片媒体字段"
+    },
+    "video": {
+      "en": "Video media field for this record",
+      "cn": "这条记录的视频媒体字段"
+    },
+    "web": {
+      "en": "Web link field for this record",
+      "cn": "这条记录的外部链接字段"
+    }
+  },
+  "patterns": [
+    {
+      "match": "^[0-9]{4}$",
+      "en": "Show only the {0} records",
+      "cn": "只显示 {0} 年的记录"
+    },
+    {
+      "match": "^section\\s",
+      "en": "Collapse or expand this section",
+      "cn": "折叠或展开这一节"
+    },
+    {
+      "match": "\\sshow$",
+      "en": "Show or hide this field in the form",
+      "cn": "在表单中显示或隐藏该字段"
+    },
+    {
+      "match": "\\sreq$",
+      "en": "Make this field required",
+      "cn": "把该字段设为必填"
+    },
+    {
+      "match": "\\score$",
+      "en": "Keep this field near the top of the form",
+      "cn": "把该字段放在表单靠前位置"
+    },
+    {
+      "match": "^(show|显示)$",
+      "en": "Show or hide this field in the form",
+      "cn": "在表单中显示或隐藏该字段"
+    },
+    {
+      "match": "^(required|必填)$",
+      "en": "Make this field required",
+      "cn": "把该字段设为必填"
+    },
+    {
+      "match": "^(core|核心)$",
+      "en": "Keep this field near the top of the form",
+      "cn": "把该字段放在表单靠前位置"
+    },
+    {
+      "match": "^[0-9]{2}",
+      "en": "Group of settings on this page",
+      "cn": "本页的设置分组"
+    }
+  ]
+}

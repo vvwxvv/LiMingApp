@@ -1,0 +1,10 @@
+/* Base design tokens (margins/colors). This is NOT the shell system.
+   Each layout shell owns its own co-located CSS and can be changed independently. */
+:root {
+  --ink:#0a0a0a; --paper:#ffffff; --mute:#8c8c8c; --soft:#bdbdbd;
+  --line:#e8e8e8; --wash:#f5f5f5; --danger:#c0392b; --success:#2e7d32;
+  --pad:48px; --box:24px; --gap:16px; --r:0px;
+  --mono:"IBM Plex Mono",ui-monospace,Menlo,monospace;
+  --sans:"Inter","Helvetica Neue",Helvetica,Arial,sans-serif;
+  --dur-fast:.15s; --dur-med:.28s;
+}

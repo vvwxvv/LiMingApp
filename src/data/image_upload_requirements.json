@@ -1,0 +1,82 @@
+{
+  "defaults": {
+    "maxSizeKB": 800,
+    "formats": [
+      "webp"
+    ],
+    "requireLowercase": true,
+    "onePerRecord": true
+  },
+  "artwork": {
+    "field": "cover_img_url",
+    "namePattern": "{year}_{title}_{no}",
+    "hint": {
+      "en": "year_title_number",
+      "cn": "年_标题_序号"
+    }
+  },
+  "image": {
+    "field": "img_url",
+    "namePattern": "{year}_{title}_{no}",
+    "hint": {
+      "en": "year_title_number",
+      "cn": "年_标题_序号"
+    }
+  },
+  "event": {
+    "field": "cover_img_url",
+    "namePattern": "{year}_{title}_{no}",
+    "hint": {
+      "en": "year_title_number",
+      "cn": "年_标题_序号"
+    }
+  },
+  "exhibition": {
+    "field": "cover_img_url",
+    "namePattern": "{year}_{title}_{no}",
+    "hint": {
+      "en": "year_title_number",
+      "cn": "年_标题_序号"
+    }
+  },
+  "writing": {
+    "field": "cover_img_url",
+    "namePattern": "{year}_{title}_{no}",
+    "hint": {
+      "en": "year_title_number",
+      "cn": "年_标题_序号"
+    }
+  },
+  "bibliography": {
+    "field": "cover_img_url",
+    "namePattern": "{year}_{title}_{no}",
+    "hint": {
+      "en": "year_title_number",
+      "cn": "年_标题_序号"
+    }
+  },
+  "series": {
+    "field": "cover_img_url",
+    "namePattern": "{year}_{title}_{no}",
+    "hint": {
+      "en": "year_title_number",
+      "cn": "年_标题_序号"
+    }
+  },
+  "fair": {
+    "field": "cover_img_url",
+    "namePattern": "{year}_{title}_{no}",
+    "hint": {
+      "en": "year_title_number",
+      "cn": "年_标题_序号"
+    }
+  },
+  "about": {
+    "field": "portrait_image_url",
+    "namePattern": "{name}_portrait_img",
+    "hint": {
+      "en": "name_portrait_img.webp",
+      "cn": "name_portrait_img.webp"
+    }
+  }
+}

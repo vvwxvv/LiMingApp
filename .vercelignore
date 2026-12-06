@@ -1,0 +1,7 @@
+.backups/
+.tools/
+src/data/local-db/
+.env*
+node_modules/
+.next/
+*.log

@@ -1,0 +1,1726 @@
+[
+  {
+    "_id": "6af2f3af96111f7cfc147258",
+    "formKey": "artwork",
+    "discovered": {
+      "sections": [
+        {
+          "key": "basic",
+          "type": "fields",
+          "label": {
+            "en": "Basic Info",
+            "cn": "基本信息"
+          },
+          "fields": [
+            {
+              "name": "artist",
+              "type": "text",
+              "label": {
+                "en": "Artist",
+                "cn": "艺术家"
+              },
+              "required": false
+            },
+            {
+              "name": "title",
+              "type": "text",
+              "label": {
+                "en": "Title",
+                "cn": "标题"
+              },
+              "required": false
+            },
+            {
+              "name": "type",
+              "type": "autocomplete",
+              "label": {
+                "en": "Type",
+                "cn": "类型"
+              },
+              "required": false
+            },
+            {
+              "name": "medium",
+              "type": "text",
+              "label": {
+                "en": "Medium",
+                "cn": "媒介"
+              },
+              "required": false
+            },
+            {
+              "name": "year",
+              "type": "year",
+              "label": {
+                "en": "Year",
+                "cn": "年份"
+              },
+              "required": false
+            },
+            {
+              "name": "size",
+              "type": "text",
+              "label": {
+                "en": "Size",
+                "cn": "尺寸"
+              },
+              "required": false
+            },
+            {
+              "name": "series",
+              "type": "text",
+              "label": {
+                "en": "Series",
+                "cn": "系列"
+              },
+              "required": false
+            }
+          ]
+        },
+        {
+          "key": "details",
+          "type": "fields",
+          "label": {
+            "en": "Details",
+            "cn": "详细信息"
+          },
+          "fields": [
+            {
+              "name": "caption",
+              "type": "multiline",
+              "label": {
+                "en": "Caption",
+                "cn": "说明"
+              },
+              "required": false
+            },
+            {
+              "name": "duration",
+              "type": "text",
+              "label": {
+                "en": "Duration",
+                "cn": "时长"
+              },
+              "required": false
+            },
+            {
+              "name": "credits",
+              "type": "text",
+              "label": {
+                "en": "Credits",
+                "cn": "鸣谢"
+              },
+              "required": false
+            },
+            {
+              "name": "special_thanks",
+              "type": "text",
+              "label": {
+                "en": "Special Thanks",
+                "cn": "特别感谢"
+              },
+              "required": false
+            }
+          ]
+        },
+        {
+          "key": "media",
+          "type": "fields",
+          "label": {
+            "en": "Media Links",
+            "cn": "媒体链接"
+          },
+          "fields": [
+            {
+              "name": "video_url",
+              "type": "text",
+              "label": {
+                "en": "Video URL",
+                "cn": "视频链接"
+              },
+              "required": false
+            },
+            {
+              "name": "web_url",
+              "type": "text",
+              "label": {
+                "en": "Website URL",
+                "cn": "网页链接"
+              },
+              "required": false
+            }
+          ]
+        },
+        {
+          "key": "pricing",
+          "type": "fields",
+          "label": {
+            "en": "Pricing & Status",
+            "cn": "定价与状态"
+          },
+          "fields": [
+            {
+              "name": "work_value",
+              "type": "text",
+              "label": {
+                "en": "Value",
+                "cn": "价值"
+              },
+              "required": false
+            },
+            {
+              "name": "sold",
+              "type": "select",
+              "label": {
+                "en": "Sold",
+                "cn": "已售"
+              },
+              "required": false
+            }
+          ]
+        },
+        {
+          "key": "ordering",
+          "type": "order",
+          "label": {
+            "en": "Ordering",
+            "cn": "排序"
+          },
+          "fields": []
+        },
+        {
+          "key": "introduction",
+          "type": "array",
+          "label": {
+            "en": "Introduction",
+            "cn": "作品介绍"
+          },
+          "fields": []
+        },
+        {
+          "key": "relations",
+          "type": "relation",
+          "label": {
+            "en": "Relations",
+            "cn": "关联"
+          },
+          "fields": []
+        }
+      ],
+      "scannedAt": {}
+    },
+    "updatedAt": {}
+  },
+  {
+    "_id": "6af2ff9296111f7cfc14731d",
+    "formKey": "exhibition",
+    "discovered": {
+      "sections": [
+        {
+          "key": "basic",
+          "type": "fields",
+          "label": {
+            "en": "Basic Info",
+            "cn": "基本信息"
+          },
+          "fields": [
+            {
+              "name": "title",
+              "type": "text",
+              "label": {
+                "en": "Title",
+                "cn": "标题"
+              },
+              "required": false
+            },
+            {
+              "name": "subtitle",
+              "type": "text",
+              "label": {
+                "en": "Subtitle",
+                "cn": "副标题"
+              },
+              "required": false
+            },
+            {
+              "name": "type",
+              "type": "select",
+              "label": {
+                "en": "Type",
+                "cn": "类型"
+              },
+              "required": false
+            },
+            {
+              "name": "year",
+              "type": "year",
+              "label": {
+                "en": "Year",
+                "cn": "年份"
+              },
+              "required": false
+            },
+            {
+              "name": "language",
+              "type": "language",
+              "label": {
+                "en": "Language",
+                "cn": "语言"
+              },
+              "required": false
+            }
+          ]
+        },
+        {
+          "key": "dates",
+          "type": "fields",
+          "label": {
+            "en": "Dates",
+            "cn": "日期"
+          },
+          "fields": [
+            {
+              "name": "date_start",
+              "type": "date",
+              "label": {
+                "en": "Start Date",
+                "cn": "开始日期"
+              },
+              "required": false
+            },
+            {
+              "name": "date_end",
+              "type": "date",
+              "label": {
+                "en": "End Date",
+                "cn": "结束日期"
+              },
+              "required": false
+            },
+            {
+              "name": "opening_date",
+              "type": "date",
+              "label": {
+                "en": "Opening Date",
+                "cn": "开幕日期"
+              },
+              "required": false
+            }
+          ]
+        },
+        {
+          "key": "location",
+          "type": "fields",
+          "label": {
+            "en": "Location & Organizers",
+            "cn": "地点与主办方"
+          },
+          "fields": [
+            {
+              "name": "venue",
+              "type": "text",
+              "label": {
+                "en": "Venue",
+                "cn": "场馆"
+              },
+              "required": false
+            },
+            {
+              "name": "location",
+              "type": "text",
+              "label": {
+                "en": "Location",
+                "cn": "地点"
+              },
+              "required": false
+            },
+            {
+              "name": "curator",
+              "type": "text",
+              "label": {
+                "en": "Curator",
+                "cn": "策展人"
+              },
+              "required": false
+            },
+            {
+              "name": "organiser",
+              "type": "text",
+              "label": {
+                "en": "Organiser",
+                "cn": "主办方"
+              },
+              "required": false
+            },
+            {
+              "name": "participating_artists",
+              "type": "text",
+              "label": {
+                "en": "Participating Artists",
+                "cn": "参展艺术家"
+              },
+              "required": false
+            }
+          ]
+        },
+        {
+          "key": "content",
+          "type": "fields",
+          "label": {
+            "en": "Content",
+            "cn": "内容"
+          },
+          "fields": [
+            {
+              "name": "caption",
+              "type": "multiline",
+              "label": {
+                "en": "Caption",
+                "cn": "说明"
+              },
+              "required": false
+            },
+            {
+              "name": "description",
+              "type": "multiline",
+              "label": {
+                "en": "Description",
+                "cn": "描述"
+              },
+              "required": false
+            }
+          ]
+        },
+        {
+          "key": "media",
+          "type": "fields",
+          "label": {
+            "en": "Media",
+            "cn": "媒体"
+          },
+          "fields": [
+            {
+              "name": "video_url",
+              "type": "text",
+              "label": {
+                "en": "Video URL",
+                "cn": "视频链接"
+              },
+              "required": false
+            },
+            {
+              "name": "web_url",
+              "type": "text",
+              "label": {
+                "en": "Web URL",
+                "cn": "网页链接"
+              },
+              "required": false
+            }
+          ]
+        },
+        {
+          "key": "settings",
+          "type": "fields",
+          "label": {
+            "en": "Settings",
+            "cn": "设置"
+          },
+          "fields": [
+            {
+              "name": "status",
+              "type": "select",
+              "label": {
+                "en": "Status",
+                "cn": "状态"
+              },
+              "required": false
+            }
+          ]
+        },
+        {
+          "key": "introduction",
+          "type": "array",
+          "label": {
+            "en": "Introduction",
+            "cn": "介绍"
+          },
+          "fields": []
+        },
+        {
+          "key": "press_release",
+          "type": "array",
+          "label": {
+            "en": "Press Release",
+            "cn": "新闻稿"
+          },
+          "fields": []
+        },
+        {
+          "key": "related",
+          "type": "custom",
+          "label": {
+            "en": "Related",
+            "cn": "相关"
+          },
+          "fields": []
+        },
+        {
+          "key": "ordering",
+          "type": "order",
+          "label": {
+            "en": "Ordering",
+            "cn": "排序"
+          },
+          "fields": []
+        }
+      ],
+      "scannedAt": {}
+    },
+    "updatedAt": {}
+  },
+  {
+    "formKey": "about",
+    "_id": "6b03ee1faf8411eebe25516d",
+    "discovered": {
+      "sections": [
+        {
+          "key": "content",
+          "type": "fields",
+          "label": {
+            "en": "Content",
+            "cn": "内容"
+          },
+          "fields": [
+            {
+              "name": "artist",
+              "type": "text",
+              "label": {
+                "en": "Artist",
+                "cn": "艺术家"
+              },
+              "required": false
+            },
+            {
+              "name": "caption",
+              "type": "multiline",
+              "label": {
+                "en": "Caption",
+                "cn": "说明"
+              },
+              "required": false
+            },
+            {
+              "name": "pdf_url",
+              "type": "text",
+              "label": {
+                "en": "pdf_url",
+                "cn": "pdf_url"
+              },
+              "required": false
+            },
+            {
+              "name": "web_url",
+              "type": "text",
+              "label": {
+                "en": "web_url",
+                "cn": "web_url"
+              },
+              "required": false
+            },
+            {
+              "name": "language",
+              "type": "language",
+              "label": {
+                "en": "Language",
+                "cn": "语言"
+              },
+              "required": false
+            }
+          ]
+        },
+        {
+          "key": "introductions",
+          "type": "array",
+          "label": {
+            "en": "Introduction",
+            "cn": "介绍"
+          },
+          "fields": []
+        },
+        {
+          "key": "ordering",
+          "type": "order",
+          "label": {
+            "en": "Ordering",
+            "cn": "排序"
+          },
+          "fields": []
+        }
+      ],
+      "scannedAt": {}
+    },
+    "updatedAt": {}
+  },
+  {
+    "formKey": "enquire",
+    "_id": "6b03ee2faf8411eebe25516e",
+    "discovered": {
+      "sections": [
+        {
+          "key": "contact",
+          "type": "fields",
+          "label": {
+            "en": "Contact Info",
+            "cn": "联系信息"
+          },
+          "fields": [
+            {
+              "name": "name",
+              "type": "text",
+              "label": {
+                "en": "Name",
+                "cn": "姓名"
+              },
+              "required": true
+            },
+            {
+              "name": "email",
+              "type": "text",
+              "label": {
+                "en": "Email",
+                "cn": "邮箱"
+              },
+              "required": true
+            }
+          ]
+        },
+        {
+          "key": "message",
+          "type": "fields",
+          "label": {
+            "en": "Message Details",
+            "cn": "留言内容"
+          },
+          "fields": [
+            {
+              "name": "message",
+              "type": "multiline",
+              "label": {
+                "en": "Message",
+                "cn": "留言"
+              },
+              "required": false
+            }
+          ]
+        },
+        {
+          "key": "system",
+          "type": "fields",
+          "label": {
+            "en": "System Info",
+            "cn": "系统信息"
+          },
+          "fields": [
+            {
+              "name": "status",
+              "type": "select",
+              "label": {
+                "en": "Status",
+                "cn": "状态"
+              },
+              "required": false
+            }
+          ]
+        }
+      ],
+      "scannedAt": {}
+    },
+    "updatedAt": {}
+  },
+  {
+    "formKey": "bibliography",
+    "_id": "6b040d75e919c89f20d4870f",
+    "discovered": {
+      "sections": [
+        {
+          "key": "relations",
+          "type": "relation",
+          "label": {
+            "en": "Relations",
+            "cn": "关联信息"
+          },
+          "fields": []
+        },
+        {
+          "key": "related_artist",
+          "type": "custom",
+          "label": {
+            "en": "Related Artists",
+            "cn": "相关艺术家"
+          },
+          "fields": []
+        },
+        {
+          "key": "basic",
+          "type": "fields",
+          "label": {
+            "en": "Basic Information",
+            "cn": "基本信息"
+          },
+          "fields": [
+            {
+              "name": "title",
+              "type": "text",
+              "label": {
+                "en": "Title",
+                "cn": "标题"
+              },
+              "required": false
+            },
+            {
+              "name": "subtitle",
+              "type": "text",
+              "label": {
+                "en": "Subtitle",
+                "cn": "副标题"
+              },
+              "required": false
+            },
+            {
+              "name": "author",
+              "type": "text",
+              "label": {
+                "en": "Author",
+                "cn": "作者"
+              },
+              "required": false
+            },
+            {
+              "name": "type",
+              "type": "text",
+              "label": {
+                "en": "Type",
+                "cn": "类型"
+              },
+              "required": false
+            },
+            {
+              "name": "year",
+              "type": "year",
+              "label": {
+                "en": "Year",
+                "cn": "年份"
+              },
+              "required": false
+            },
+            {
+              "name": "date",
+              "type": "text",
+              "label": {
+                "en": "Date",
+                "cn": "日期"
+              },
+              "required": false
+            },
+            {
+              "name": "published_at",
+              "type": "text",
+              "label": {
+                "en": "Published At",
+                "cn": "出版时间"
+              },
+              "required": false
+            },
+            {
+              "name": "language",
+              "type": "language",
+              "label": {
+                "en": "Language",
+                "cn": "语言"
+              },
+              "required": false
+            }
+          ]
+        },
+        {
+          "key": "media",
+          "type": "fields",
+          "label": {
+            "en": "Media Links",
+            "cn": "媒体链接"
+          },
+          "fields": [
+            {
+              "name": "pdf_url",
+              "type": "text",
+              "label": {
+                "en": "PDF URL",
+                "cn": "PDF链接"
+              },
+              "required": false
+            },
+            {
+              "name": "web_url",
+              "type": "text",
+              "label": {
+                "en": "Website URL",
+                "cn": "网页链接"
+              },
+              "required": false
+            },
+            {
+              "name": "video_url",
+              "type": "text",
+              "label": {
+                "en": "Video URL",
+                "cn": "视频链接"
+              },
+              "required": false
+            }
+          ]
+        },
+        {
+          "key": "ordering",
+          "type": "order",
+          "label": {
+            "en": "Ordering",
+            "cn": "排序"
+          },
+          "fields": []
+        }
+      ],
+      "scannedAt": {}
+    },
+    "updatedAt": {}
+  },
+  {
+    "formKey": "event",
+    "_id": "6b040d7ce919c89f20d48710",
+    "discovered": {
+      "sections": [
+        {
+          "key": "basic",
+          "type": "fields",
+          "label": {
+            "en": "Basic Info",
+            "cn": "基本信息"
+          },
+          "fields": [
+            {
+              "name": "title",
+              "type": "text",
+              "label": {
+                "en": "Title",
+                "cn": "标题"
+              },
+              "required": false
+            },
+            {
+              "name": "subtitle",
+              "type": "text",
+              "label": {
+                "en": "subtitle",
+                "cn": "subtitle"
+              },
+              "required": false
+            },
+            {
+              "name": "type",
+              "type": "text",
+              "label": {
+                "en": "Type",
+                "cn": "类型"
+              },
+              "required": false
+            }
+          ]
+        },
+        {
+          "key": "datetime",
+          "type": "fields",
+          "label": {
+            "en": "Date & Time",
+            "cn": "日期与时间"
+          },
+          "fields": [
+            {
+              "name": "year",
+              "type": "year",
+              "label": {
+                "en": "Year",
+                "cn": "年份"
+              },
+              "required": false
+            },
+            {
+              "name": "date_time",
+              "type": "text",
+              "label": {
+                "en": "date_time",
+                "cn": "date_time"
+              },
+              "required": false
+            }
+          ]
+        },
+        {
+          "key": "location",
+          "type": "fields",
+          "label": {
+            "en": "Location",
+            "cn": "地点"
+          },
+          "fields": [
+            {
+              "name": "venue",
+              "type": "text",
+              "label": {
+                "en": "Venue",
+                "cn": "场馆"
+              },
+              "required": false
+            },
+            {
+              "name": "address",
+              "type": "text",
+              "label": {
+                "en": "Address",
+                "cn": "地址"
+              },
+              "required": false
+            }
+          ]
+        },
+        {
+          "key": "credits",
+          "type": "fields",
+          "label": {
+            "en": "Credits",
+            "cn": "鸣谢"
+          },
+          "fields": [
+            {
+              "name": "host",
+              "type": "text",
+              "label": {
+                "en": "Host",
+                "cn": "主办方"
+              },
+              "required": false
+            },
+            {
+              "name": "support",
+              "type": "text",
+              "label": {
+                "en": "Support",
+                "cn": "支持单位"
+              },
+              "required": false
+            },
+            {
+              "name": "special_thanks",
+              "type": "text",
+              "label": {
+                "en": "Special Thanks",
+                "cn": "特别鸣谢"
+              },
+              "required": false
+            }
+          ]
+        },
+        {
+          "key": "content",
+          "type": "fields",
+          "label": {
+            "en": "Content",
+            "cn": "内容"
+          },
+          "fields": [
+            {
+              "name": "caption",
+              "type": "multiline",
+              "label": {
+                "en": "Caption",
+                "cn": "说明文字"
+              },
+              "required": false
+            }
+          ]
+        },
+        {
+          "key": "introduction",
+          "type": "array",
+          "label": {
+            "en": "Introduction",
+            "cn": "引言"
+          },
+          "fields": []
+        },
+        {
+          "key": "relations",
+          "type": "relation",
+          "label": {
+            "en": "Related Artworks",
+            "cn": "关联作品"
+          },
+          "fields": []
+        },
+        {
+          "key": "links",
+          "type": "fields",
+          "label": {
+            "en": "Links",
+            "cn": "链接"
+          },
+          "fields": [
+            {
+              "name": "web_url",
+              "type": "text",
+              "label": {
+                "en": "web_url",
+                "cn": "web_url"
+              },
+              "required": false
+            },
+            {
+              "name": "video_url",
+              "type": "text",
+              "label": {
+                "en": "video_url",
+                "cn": "video_url"
+              },
+              "required": false
+            }
+          ]
+        },
+        {
+          "key": "ordering",
+          "type": "order",
+          "label": {
+            "en": "Ordering",
+            "cn": "排序"
+          },
+          "fields": []
+        }
+      ],
+      "scannedAt": {}
+    },
+    "updatedAt": {}
+  },
+  {
+    "formKey": "image",
+    "_id": "6b040d8fe919c89f20d48711",
+    "discovered": {
+      "sections": [
+        {
+          "key": "tags",
+          "type": "custom",
+          "label": {
+            "en": "tags",
+            "cn": "tags"
+          },
+          "fields": []
+        },
+        {
+          "key": "content",
+          "type": "fields",
+          "label": {
+            "en": "content",
+            "cn": "content"
+          },
+          "fields": [
+            {
+              "name": "caption_en",
+              "type": "multiline",
+              "label": {
+                "en": "Caption (English)",
+                "cn": "说明（英文）"
+              },
+              "required": false
+            },
+            {
+              "name": "caption_cn",
+              "type": "multiline",
+              "label": {
+                "en": "Caption (Chinese)",
+                "cn": "说明（中文）"
+              },
+              "required": false
+            },
+            {
+              "name": "type",
+              "type": "text",
+              "label": {
+                "en": "Type",
+                "cn": "类型"
+              },
+              "required": false
+            }
+          ]
+        }
+      ],
+      "scannedAt": {}
+    },
+    "updatedAt": {}
+  },
+  {
+    "formKey": "series",
+    "_id": "6b040d94e919c89f20d48712",
+    "discovered": {
+      "sections": [
+        {
+          "key": "basic",
+          "type": "fields",
+          "label": {
+            "en": "Basic Info",
+            "cn": "基本信息"
+          },
+          "fields": [
+            {
+              "name": "artist",
+              "type": "text",
+              "label": {
+                "en": "Artist",
+                "cn": "艺术家"
+              },
+              "required": false
+            },
+            {
+              "name": "title",
+              "type": "text",
+              "label": {
+                "en": "Title",
+                "cn": "标题"
+              },
+              "required": false
+            },
+            {
+              "name": "type",
+              "type": "text",
+              "label": {
+                "en": "Type",
+                "cn": "类型"
+              },
+              "required": false
+            },
+            {
+              "name": "medium",
+              "type": "text",
+              "label": {
+                "en": "Medium",
+                "cn": "媒介"
+              },
+              "required": false
+            },
+            {
+              "name": "year",
+              "type": "year",
+              "label": {
+                "en": "Year",
+                "cn": "年份"
+              },
+              "required": false
+            },
+            {
+              "name": "language",
+              "type": "language",
+              "label": {
+                "en": "Language",
+                "cn": "语言"
+              },
+              "required": false
+            }
+          ]
+        },
+        {
+          "key": "content",
+          "type": "fields",
+          "label": {
+            "en": "Content",
+            "cn": "内容"
+          },
+          "fields": [
+            {
+              "name": "caption",
+              "type": "multiline",
+              "label": {
+                "en": "Caption",
+                "cn": "说明文字"
+              },
+              "required": false
+            }
+          ]
+        },
+        {
+          "key": "credits",
+          "type": "fields",
+          "label": {
+            "en": "Credits",
+            "cn": "鸣谢"
+          },
+          "fields": [
+            {
+              "name": "credits",
+              "type": "text",
+              "label": {
+                "en": "Credits",
+                "cn": "鸣谢"
+              },
+              "required": false
+            },
+            {
+              "name": "special_thanks",
+              "type": "text",
+              "label": {
+                "en": "Special Thanks",
+                "cn": "特别鸣谢"
+              },
+              "required": false
+            }
+          ]
+        },
+        {
+          "key": "introduction",
+          "type": "array",
+          "label": {
+            "en": "Introduction",
+            "cn": "引言"
+          },
+          "fields": []
+        },
+        {
+          "key": "ordering",
+          "type": "order",
+          "label": {
+            "en": "Ordering",
+            "cn": "排序"
+          },
+          "fields": []
+        }
+      ],
+      "scannedAt": {}
+    },
+    "updatedAt": {}
+  },
+  {
+    "formKey": "video",
+    "_id": "6b040d9de919c89f20d48713",
+    "discovered": {
+      "sections": [
+        {
+          "key": "basic",
+          "type": "fields",
+          "label": {
+            "en": "Basic Information",
+            "cn": "基本信息"
+          },
+          "fields": [
+            {
+              "name": "video_url",
+              "type": "text",
+              "label": {
+                "en": "Video URL",
+                "cn": "视频链接"
+              },
+              "required": false
+            }
+          ]
+        },
+        {
+          "key": "tags",
+          "type": "custom",
+          "label": {
+            "en": "Tags",
+            "cn": "标签"
+          },
+          "fields": []
+        },
+        {
+          "key": "content",
+          "type": "fields",
+          "label": {
+            "en": "content",
+            "cn": "content"
+          },
+          "fields": [
+            {
+              "name": "caption_en",
+              "type": "multiline",
+              "label": {
+                "en": "Caption (English)",
+                "cn": "说明（英文）"
+              },
+              "required": false
+            },
+            {
+              "name": "caption_cn",
+              "type": "multiline",
+              "label": {
+                "en": "Caption (Chinese)",
+                "cn": "说明（中文）"
+              },
+              "required": false
+            },
+            {
+              "name": "type",
+              "type": "text",
+              "label": {
+                "en": "Type",
+                "cn": "类型"
+              },
+              "required": false
+            }
+          ]
+        },
+        {
+          "key": "ordering",
+          "type": "order",
+          "label": {
+            "en": "Ordering",
+            "cn": "排序"
+          },
+          "fields": []
+        }
+      ],
+      "scannedAt": {}
+    },
+    "updatedAt": {}
+  },
+  {
+    "formKey": "web",
+    "_id": "6b040da6e919c89f20d48714",
+    "discovered": {
+      "sections": [
+        {
+          "key": "basic",
+          "type": "fields",
+          "label": {
+            "en": "Basic Info",
+            "cn": "基本信息"
+          },
+          "fields": [
+            {
+              "name": "web_url",
+              "type": "text",
+              "label": {
+                "en": "Web URL",
+                "cn": "网站链接"
+              },
+              "required": false
+            }
+          ]
+        },
+        {
+          "key": "tags",
+          "type": "custom",
+          "label": {
+            "en": "Tags",
+            "cn": "标签"
+          },
+          "fields": []
+        },
+        {
+          "key": "content",
+          "type": "fields",
+          "label": {
+            "en": "content",
+            "cn": "content"
+          },
+          "fields": [
+            {
+              "name": "caption_en",
+              "type": "multiline",
+              "label": {
+                "en": "Caption (English)",
+                "cn": "说明（英文）"
+              },
+              "required": false
+            },
+            {
+              "name": "caption_cn",
+              "type": "multiline",
+              "label": {
+                "en": "Caption (Chinese)",
+                "cn": "说明（中文）"
+              },
+              "required": false
+            },
+            {
+              "name": "type",
+              "type": "text",
+              "label": {
+                "en": "Type",
+                "cn": "类型"
+              },
+              "required": false
+            }
+          ]
+        },
+        {
+          "key": "ordering",
+          "type": "order",
+          "label": {
+            "en": "Ordering",
+            "cn": "排序"
+          },
+          "fields": []
+        }
+      ],
+      "scannedAt": {}
+    },
+    "updatedAt": {}
+  },
+  {
+    "formKey": "writing",
+    "_id": "6b040dafe919c89f20d48715",
+    "discovered": {
+      "sections": [
+        {
+          "key": "basic",
+          "type": "fields",
+          "label": {
+            "en": "Basic Information",
+            "cn": "基本信息"
+          },
+          "fields": [
+            {
+              "name": "title",
+              "type": "text",
+              "label": {
+                "en": "Title",
+                "cn": "标题"
+              },
+              "required": false
+            },
+            {
+              "name": "subtitle",
+              "type": "text",
+              "label": {
+                "en": "Subtitle",
+                "cn": "副标题"
+              },
+              "required": false
+            },
+            {
+              "name": "author",
+              "type": "text",
+              "label": {
+                "en": "Author",
+                "cn": "作者"
+              },
+              "required": false
+            },
+            {
+              "name": "year",
+              "type": "year",
+              "label": {
+                "en": "Year",
+                "cn": "年份"
+              },
+              "required": false
+            }
+          ]
+        },
+        {
+          "key": "content",
+          "type": "fields",
+          "label": {
+            "en": "Content",
+            "cn": "内容"
+          },
+          "fields": [
+            {
+              "name": "summary",
+              "type": "multiline",
+              "label": {
+                "en": "Summary",
+                "cn": "摘要"
+              },
+              "required": false
+            },
+            {
+              "name": "caption",
+              "type": "multiline",
+              "label": {
+                "en": "Caption",
+                "cn": "说明"
+              },
+              "required": false
+            }
+          ]
+        },
+        {
+          "key": "paragraphs",
+          "type": "array",
+          "label": {
+            "en": "Paragraphs",
+            "cn": "段落"
+          },
+          "fields": []
+        },
+        {
+          "key": "metadata",
+          "type": "fields",
+          "label": {
+            "en": "Metadata",
+            "cn": "元数据"
+          },
+          "fields": [
+            {
+              "name": "keywords",
+              "type": "text",
+              "label": {
+                "en": "Keywords",
+                "cn": "关键词"
+              },
+              "required": false
+            },
+            {
+              "name": "category",
+              "type": "text",
+              "label": {
+                "en": "Category",
+                "cn": "分类"
+              },
+              "required": false
+            },
+            {
+              "name": "type",
+              "type": "text",
+              "label": {
+                "en": "Type",
+                "cn": "类型"
+              },
+              "required": false
+            },
+            {
+              "name": "status",
+              "type": "text",
+              "label": {
+                "en": "Status",
+                "cn": "状态"
+              },
+              "required": false
+            },
+            {
+              "name": "tag",
+              "type": "text",
+              "label": {
+                "en": "tag",
+                "cn": "tag"
+              },
+              "required": false
+            },
+            {
+              "name": "language",
+              "type": "language",
+              "label": {
+                "en": "Language",
+                "cn": "语言"
+              },
+              "required": false
+            }
+          ]
+        }
+      ],
+      "scannedAt": {}
+    },
+    "updatedAt": {}
+  },
+  {
+    "formKey": "resume",
+    "_id": "6b040db9e919c89f20d48716",
+    "discovered": {
+      "sections": [
+        {
+          "key": "basic",
+          "type": "fields",
+          "label": {
+            "en": "Basic Info",
+            "cn": "基本信息"
+          },
+          "fields": [
+            {
+              "name": "artist",
+              "type": "text",
+              "label": {
+                "en": "Artist",
+                "cn": "艺术家"
+              },
+              "required": false
+            },
+            {
+              "name": "type",
+              "type": "text",
+              "label": {
+                "en": "Type",
+                "cn": "类型"
+              },
+              "required": false
+            },
+            {
+              "name": "year",
+              "type": "year",
+              "label": {
+                "en": "Year",
+                "cn": "年份"
+              },
+              "required": false
+            },
+            {
+              "name": "language",
+              "type": "language",
+              "label": {
+                "en": "Language",
+                "cn": "语言"
+              },
+              "required": false
+            }
+          ]
+        },
+        {
+          "key": "dates",
+          "type": "fields",
+          "label": {
+            "en": "Dates",
+            "cn": "日期"
+          },
+          "fields": [
+            {
+              "name": "start_date",
+              "type": "text",
+              "label": {
+                "en": "Start Date",
+                "cn": "开始日期"
+              },
+              "required": false
+            },
+            {
+              "name": "end_date",
+              "type": "text",
+              "label": {
+                "en": "End Date",
+                "cn": "结束日期"
+              },
+              "required": false
+            }
+          ]
+        },
+        {
+          "key": "content",
+          "type": "fields",
+          "label": {
+            "en": "Content",
+            "cn": "内容"
+          },
+          "fields": [
+            {
+              "name": "description",
+              "type": "multiline",
+              "label": {
+                "en": "Description",
+                "cn": "描述"
+              },
+              "required": false
+            }
+          ]
+        },
+        {
+          "key": "introduction",
+          "type": "array",
+          "label": {
+            "en": "Introduction",
+            "cn": "引言"
+          },
+          "fields": []
+        }
+      ],
+      "scannedAt": {}
+    },
+    "updatedAt": {}
+  },
+  {
+    "formKey": "artist-contact",
+    "_id": "6b08264a5908ac3f797433b9",
+    "discovered": {
+      "sections": [
+        {
+          "key": "content",
+          "type": "fields",
+          "label": {
+            "en": "Contact Info",
+            "cn": "联系信息"
+          },
+          "fields": [
+            {
+              "name": "artist_name",
+              "type": "text",
+              "label": {
+                "en": "Artist Name",
+                "cn": "艺术家姓名"
+              },
+              "required": false
+            },
+            {
+              "name": "email",
+              "type": "text",
+              "label": {
+                "en": "Email",
+                "cn": "电子邮箱"
+              },
+              "required": false
+            },
+            {
+              "name": "phone",
+              "type": "text",
+              "label": {
+                "en": "Phone",
+                "cn": "电话"
+              },
+              "required": false
+            },
+            {
+              "name": "web_url",
+              "type": "text",
+              "label": {
+                "en": "Website URL",
+                "cn": "官网链接"
+              },
+              "required": false
+            },
+            {
+              "name": "language",
+              "type": "language",
+              "label": {
+                "en": "Language",
+                "cn": "语言"
+              },
+              "required": false
+            }
+          ]
+        },
+        {
+          "key": "address",
+          "type": "array",
+          "label": {
+            "en": "Address",
+            "cn": "地址"
+          },
+          "fields": []
+        },
+        {
+          "key": "social_media",
+          "type": "object-array",
+          "label": {
+            "en": "Social Media",
+            "cn": "社交媒体"
+          },
+          "fields": []
+        }
+      ],
+      "scannedAt": {}
+    },
+    "updatedAt": {}
+  }
+]

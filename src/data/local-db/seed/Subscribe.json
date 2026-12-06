@@ -1,0 +1,93 @@
+[
+  {
+    "_id": "ba36d9ee9b3dabf1c8aa3357",
+    "name": "Chen Yu",
+    "email": "chen.yu@example.com",
+    "isActive": true,
+    "createdAt": "2026-11-24T09:12:00.000Z"
+  },
+  {
+    "_id": "3d0ff6f161ec74fc0162e97b",
+    "name": "Zhou Lan",
+    "email": "zhoulan@example.cn",
+    "isActive": true,
+    "createdAt": "2026-11-08T14:30:00.000Z"
+  },
+  {
+    "_id": "24342125cd1f6b849a58b614",
+    "name": "",
+    "email": "anon.reader@example.com",
+    "isActive": true,
+    "createdAt": "2026-10-30T02:05:00.000Z"
+  },
+  {
+    "_id": "cf7491977b1d9ded8113d491",
+    "name": "Lin Hao",
+    "email": "lin.hao@example.org",
+    "isActive": false,
+    "createdAt": "2026-10-12T18:40:00.000Z"
+  },
+  {
+    "_id": "f27c608870e8464df608bbd1",
+    "name": "王凯梅",
+    "email": "wangkm@example.cn",
+    "isActive": true,
+    "createdAt": "2026-09-03T07:22:00.000Z"
+  },
+  {
+    "_id": "86eec6c75eb02771068c66ea",
+    "name": "Sample Gallery",
+    "email": "info@sample-gallery.com",
+    "isActive": true,
+    "createdAt": "2026-07-19T11:00:00.000Z"
+  },
+  {
+    "_id": "25b5efc2e7f03e2fdc6a2d45",
+    "name": "Chen Wei",
+    "email": "chenwei@example.com",
+    "isActive": true,
+    "createdAt": "2026-05-02T16:45:00.000Z"
+  },
+  {
+    "_id": "795b3faab2bad1812a7b00c9",
+    "name": "Maria Rossi",
+    "email": "m.rossi@example.it",
+    "isActive": false,
+    "createdAt": "2026-03-27T08:10:00.000Z"
+  },
+  {
+    "_id": "607ed9fc4989c1a7f116ade4",
+    "name": "Tom Baker",
+    "email": "tom@example.co.uk",
+    "isActive": true,
+    "createdAt": "2026-01-15T21:55:00.000Z"
+  },
+  {
+    "_id": "d9eed13b91265e8454804954",
+    "name": "",
+    "email": "press@example.org",
+    "isActive": true,
+    "createdAt": "2025-12-31T23:30:00.000Z"
+  },
+  {
+    "_id": "e0cc1c00476f4782be88c2ff",
+    "name": "Sample Editors",
+    "email": "editors@sample-annual.com",
+    "isActive": true,
+    "createdAt": "2025-11-20T10:00:00.000Z"
+  },
+  {
+    "_id": "1896630d2ce351e94dc7dc12",
+    "name": "Liu Fang",
+    "email": "liufang@example.cn",
+    "isActive": false,
+    "createdAt": "2025-08-08T05:00:00.000Z"
+  },
+  {
+    "_id": "6c03098131ffa1ed1405dd25",
+    "name": "Kim Soo",
+    "email": "kim.soo@example.kr",
+    "isActive": true,
+    "createdAt": "2025-04-14T13:20:00.000Z"
+  }
+]

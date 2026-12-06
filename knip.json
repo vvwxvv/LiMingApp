@@ -1,0 +1,15 @@
+{
+  "entry": [
+    "src/app/**/{page,layout,route,template,loading,error,not-found}.{js,jsx,ts,tsx}",
+    "scripts/**/*.mjs",
+    "tests/**/*.mjs"
+  ],
+  "project": [
+    "src/**/*.{js,jsx,ts,tsx}"
+  ],
+  "ignoreDependencies": [],
+  "ignore": [
+    "src/components/animations/variants.js",
+    "src/app/api/_lib/sanitize.js"
+  ]
+}
